@@ -14,7 +14,7 @@
 				132BCBB251CF02E27A35E9C968DF58C9 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				F0D3DC6988BFBA246C941FFF3AB717F9 /* PBXTargetDependency */,
+				1BF728604C826790EBB99F39EAD516AD /* PBXTargetDependency */,
 			);
 			name = DIOFacebookAdapter;
 		};
@@ -30,12 +30,12 @@
 		};
 		D53454FBB630479B01CA0A777383E94F /* FBAudienceNetwork */ = {
 			isa = PBXAggregateTarget;
-			buildConfigurationList = 60B75239B020DE7AC9E05ACA48A3C292 /* Build configuration list for PBXAggregateTarget "FBAudienceNetwork" */;
+			buildConfigurationList = 80E2312018A7930FD5B089F8A4BDDBAE /* Build configuration list for PBXAggregateTarget "FBAudienceNetwork" */;
 			buildPhases = (
-				786706A59E1DE1F7C7A8F4E55952236C /* [CP] Copy XCFrameworks */,
+				025DC4112754CC91CEB305E05CDED5A0 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				39DFCD1D7EC6F75E6FD4A2A32D97AC1C /* PBXTargetDependency */,
+				647F971A549241E084FEDE29183F8E45 /* PBXTargetDependency */,
 			);
 			name = FBAudienceNetwork;
 		};
@@ -46,193 +46,191 @@
 				296ED762E5E283E93C104974494DF3F7 /* [CP] Copy XCFrameworks */,
 			);
 			dependencies = (
-				D61535C819FE44766FA153D30CEE251B /* PBXTargetDependency */,
+				EC1539119A83498A754044D4118AA946 /* PBXTargetDependency */,
 			);
 			name = DIOSDK;
 		};
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
+		8CF4541960718B4581B88D33975A713C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = CA34C08841BA1F12B685F04B62AD33B4 /* PrivacyInfo.xcprivacy */; };
 		8FF3AFA0F0F93D12E41C83705ACB2A4A /* Pods-AppLovinMediation-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6F9836AA448DAE64D55AE3A079644AC4 /* Pods-AppLovinMediation-dummy.m */; };
 		973FA4A8EE3929FBD9625712990095BD /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		C8B064EA8E1CB15F7807D60726C1A8C6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6D2C8243D63913792032E1636CC8701D /* PrivacyInfo.xcprivacy */; };
 		DF128C78438E5882DECB990C446E726F /* Pods-AppLovinMediation-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1BD23A0ABFA13EAC4F6D3E38DD7D5B3D /* Pods-AppLovinMediation-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		1E17C970D51F62720FBAD4A888D624C0 /* PBXContainerItemProxy */ = {
+		2C461CD20931D4EAA7BD72584A6E3235 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D53454FBB630479B01CA0A777383E94F;
+			remoteInfo = FBAudienceNetwork;
+		};
+		2E89F6B0709B80701560FBE7D0085EF0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D53454FBB630479B01CA0A777383E94F;
+			remoteInfo = FBAudienceNetwork;
+		};
+		44CBCECA6F25D1026E5FB5E287072F1E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 01A0B55FA45772C4BEE5CA9A4A1D54B7;
 			remoteInfo = DIOFacebookAdapter;
 		};
-		69DAEA52E92B7A40C346347371A2B2C2 /* PBXContainerItemProxy */ = {
+		7BE779F0E26C4DA3C051DA5A6FC2178B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 01A0B55FA45772C4BEE5CA9A4A1D54B7;
+			remoteInfo = DIOFacebookAdapter;
+		};
+		DB6D0CDC7697D7277F77E17467FA1CE6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5BC46914A3617E8E5EA6E625B5DD1684;
 			remoteInfo = AppLovinSDK;
 		};
-		97D6D3A060A7B0E109AFEAA71D9944D7 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D53454FBB630479B01CA0A777383E94F;
-			remoteInfo = FBAudienceNetwork;
-		};
-		A0BEFB7B2AB77BEAD4BF920D1FC69FE2 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 01A0B55FA45772C4BEE5CA9A4A1D54B7;
-			remoteInfo = DIOFacebookAdapter;
-		};
-		A14EE548FC01707E093FDE50CAC8853B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D53454FBB630479B01CA0A777383E94F;
-			remoteInfo = FBAudienceNetwork;
-		};
-		F7F6BC50B2AFA67B9E5C5F181F66C563 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D6871F80A363FF4283E6794B6217A0D4;
-			remoteInfo = DIOSDK;
-		};
-		FEE5F5FCDE10ED32E6619BF89443E0F7 /* PBXContainerItemProxy */ = {
+		DE3B712E43CC202A80B71BF067A948E3 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 07E4850854598EAB507B636791D774FB;
 			remoteInfo = "FBAudienceNetwork-FBAudienceNetwork";
 		};
+		E6ECF7637C6D133ACE5D906826088294 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D6871F80A363FF4283E6794B6217A0D4;
+			remoteInfo = DIOSDK;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		01DA022EC2F8049E92CD032E6F1EBCC5 /* FBAdBridgeCommon.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeCommon.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdBridgeCommon.h"; sourceTree = "<group>"; };
-		0213404AABCA40DDB78FEC6B91E6435F /* FBNativeAdScrollView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdScrollView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdScrollView.h"; sourceTree = "<group>"; };
-		03257C1500E8771F7A447B0ED23C3BCA /* FBNativeAdCollectionViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewCellProvider.h"; sourceTree = "<group>"; };
-		0385E358747955571876B9400EA7F002 /* AppLovinSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AppLovinSDK.debug.xcconfig; sourceTree = "<group>"; };
+		00EB93C0632375795942444195A89F17 /* FBAdBridgeContainer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeContainer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdBridgeContainer.h"; sourceTree = "<group>"; };
+		01B27C681F63633C6F81BC4772ACFC6C /* FBAdDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdDefines.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdDefines.h"; sourceTree = "<group>"; };
 		049F7DFE4603BC7D9C9E2F45A8D171A0 /* Pods-AppLovinMediation */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-AppLovinMediation"; path = Pods_AppLovinMediation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		0710A78CDEF68AFE7248F415E82CC490 /* FBInterstitialAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBInterstitialAdBridge.h"; sourceTree = "<group>"; };
+		05A36A64E0382922B0DC1DD151B8F22F /* FBAudienceNetwork.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = FBAudienceNetwork.xcframework; path = Static/FBAudienceNetwork.xcframework; sourceTree = "<group>"; };
+		0660F8A5020C566B3D87B74FAF0D4BF2 /* DIOSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOSDK.release.xcconfig; sourceTree = "<group>"; };
+		06877A7BDF5ACB7C315872AB5F48397B /* FBNativeAdCollectionViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewAdProvider.h"; sourceTree = "<group>"; };
+		0768DFB2231502FF851235A8475EB1E4 /* FBAdUtilityBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdUtilityBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdUtilityBridge.h"; sourceTree = "<group>"; };
 		07D7BE1F2B309EA5A55E6A6A50CDF404 /* Pods-AppLovinMediation-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-AppLovinMediation-frameworks.sh"; sourceTree = "<group>"; };
-		08BF77998E7443F0BB0735900792CABB /* FBRewardedInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBRewardedInterstitialAd.h"; sourceTree = "<group>"; };
-		09E6EDEA12A7D8A236D144D10B1C2FBB /* DIOFacebookAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOFacebookAdapter.debug.xcconfig; sourceTree = "<group>"; };
-		0CA7F222639A1C8BD333263C97C05052 /* FBNativeAdTableViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewAdProvider.h"; sourceTree = "<group>"; };
-		0CC8BD913283D89889DCC17B853975BC /* FBNativeAdViewAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdViewAttributes.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdViewAttributes.h"; sourceTree = "<group>"; };
-		0FC8192D3DDD5F06FEA5FA49BFFE82B8 /* FBRewardedVideoAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBRewardedVideoAd.h"; sourceTree = "<group>"; };
-		1057678F4B484A69EC168E9D740E1A73 /* DIOSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOSDK.release.xcconfig; sourceTree = "<group>"; };
-		111EB2D1CD70A581512316F207C1DFDD /* FBRewardedVideoAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBRewardedVideoAd.h"; sourceTree = "<group>"; };
+		0B28C31382D90CB7712A42109958A200 /* UIView+FBNativeAdViewTag.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+FBNativeAdViewTag.h"; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/UIView+FBNativeAdViewTag.h"; sourceTree = "<group>"; };
+		0BC1BC92A31CB46F9EC9994476A6B0DE /* FBAdIconView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdIconView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdIconView.h"; sourceTree = "<group>"; };
+		0BF023279B9669DE21B82ED26A4F4B03 /* FBNativeAdScrollView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdScrollView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdScrollView.h"; sourceTree = "<group>"; };
+		0EB24E2CBED86304BD1237C33BBCAA02 /* FBAdOptionsView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdOptionsView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdOptionsView.h"; sourceTree = "<group>"; };
+		104914D0AF2B2BFCB848FA8670D68388 /* AppLovinSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "AppLovinSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		10B8A68B7A4BE5AB2CD735A86AA38B73 /* FBRewardedVideoAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBRewardedVideoAdBridge.h"; sourceTree = "<group>"; };
 		1140CC8CEED2BFF892C47B643EAC5E61 /* Pods-AppLovinMediation-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-AppLovinMediation-acknowledgements.plist"; sourceTree = "<group>"; };
-		11C87EB48F276E0264D154576AD0CB46 /* FBNativeAdCollectionViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewCellProvider.h"; sourceTree = "<group>"; };
-		16CA418BC382212BA06463E55732CFB5 /* FBNativeAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAd.h"; sourceTree = "<group>"; };
-		18428A2830A3815EE6E13DB6A9DC8B06 /* FBNativeAdViewAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdViewAttributes.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdViewAttributes.h"; sourceTree = "<group>"; };
-		1934BDECF982F77A05DBEDCD942663A6 /* FBAdUtilityBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdUtilityBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdUtilityBridge.h"; sourceTree = "<group>"; };
+		18865282AFD3A27E69FCD691DFFD57C4 /* FBAdImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdImage.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdImage.h"; sourceTree = "<group>"; };
 		1BD23A0ABFA13EAC4F6D3E38DD7D5B3D /* Pods-AppLovinMediation-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-AppLovinMediation-umbrella.h"; sourceTree = "<group>"; };
-		23F1931DC845A01466082A40007040C8 /* FBAdExperienceConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExperienceConfig.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdExperienceConfig.h"; sourceTree = "<group>"; };
-		25F0755709DFA7125DC4B709B2891E28 /* FBRewardedVideoAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBRewardedVideoAdBridge.h"; sourceTree = "<group>"; };
-		261B97259D0D9F22332A00E0802A08BD /* ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist"; sourceTree = "<group>"; };
-		2699F64DDE0F9CBD77CDF9C81CFCD903 /* FBAdSize.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSize.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSize.h"; sourceTree = "<group>"; };
-		283EA7D5775323CD89FB876CC2B72E5B /* DIOFacebookAdapter.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = DIOFacebookAdapter.xcframework; sourceTree = "<group>"; };
-		2EB89D772A0F9874C75623BCA387BDA1 /* FBInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBInterstitialAd.h"; sourceTree = "<group>"; };
-		2ED6CC65DF110F0372B4028F6A81F8B3 /* FBAdDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdDefines.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdDefines.h"; sourceTree = "<group>"; };
-		34AB545CD177A8DF28EFC403BFFFB5F1 /* FBAdSettings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettings.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSettings.h"; sourceTree = "<group>"; };
-		3659D5BB2D4DFE5A2C03898B4FA4F73A /* FBNativeAdBaseView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBaseView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdBaseView.h"; sourceTree = "<group>"; };
-		368FBAFDA0C3F05C0B8712EDADEBA9AC /* FBNativeAdScrollView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdScrollView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdScrollView.h"; sourceTree = "<group>"; };
+		1F43374541147E40C75570CDA8015FFF /* FBNativeAdsManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdsManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdsManager.h"; sourceTree = "<group>"; };
+		20219EE71D3FBA641ED6A211AD6CF998 /* FBAdSize.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSize.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSize.h"; sourceTree = "<group>"; };
+		22E8B465909FD7FE3189A981391658DF /* FBNativeAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdView.h"; sourceTree = "<group>"; };
+		28BB4CE1953425ED6E23325D56CAF929 /* FBAdSettingsBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettingsBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSettingsBridge.h"; sourceTree = "<group>"; };
+		29380FFA65CD35F01697324A031CC718 /* FBNativeBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeBannerAd.h"; sourceTree = "<group>"; };
+		2AE378182833F51E24C52552D1FBE7EE /* AppLovinSDKResources.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = AppLovinSDKResources.bundle; path = "applovin-ios-sdk-12.3.1/AppLovinSDKResources.bundle"; sourceTree = "<group>"; };
+		346D5E7674B3EA5A335D66215B01900B /* FBAdChoicesView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdChoicesView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdChoicesView.h"; sourceTree = "<group>"; };
+		353403B7A4D72DA538682D6177DD6234 /* FBAdBridgeCommon.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeCommon.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdBridgeCommon.h"; sourceTree = "<group>"; };
+		3695660D3C0A72C2D39A8C5A01ED8E48 /* FBDynamicBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBDynamicBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBDynamicBannerAd.h"; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		3A0028657787375A0B53B07CC80580CB /* FBANAdVideoRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBANAdVideoRenderer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBANAdVideoRenderer.h"; sourceTree = "<group>"; };
-		3AEB82A5F368337B8D83D41CD38B50E8 /* FBNativeBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeBannerAd.h"; sourceTree = "<group>"; };
+		3AD8646B358EA55E4361D3D739C87023 /* AppLovinSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AppLovinSDK.debug.xcconfig; sourceTree = "<group>"; };
 		3C2D5589B393BD28ED4EA3781B95C395 /* Pods-AppLovinMediation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-AppLovinMediation.release.xcconfig"; sourceTree = "<group>"; };
-		416ED2FB648C0F23ED24ABB8A17E0AE7 /* FBAdBridgeContainer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeContainer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdBridgeContainer.h"; sourceTree = "<group>"; };
-		4222B8D8016E51CC34898E765903F1EC /* FBAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdView.h"; sourceTree = "<group>"; };
-		44649150965BB13D6FDEA2B40D07DBD0 /* FBAdSDKNotificationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSDKNotificationManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSDKNotificationManager.h"; sourceTree = "<group>"; };
-		4829F9B417E1F7E392FB519B5E68807F /* FBAdExtraHint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExtraHint.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdExtraHint.h"; sourceTree = "<group>"; };
-		4853734640C8171E0243EBBF38478C85 /* FBNativeAdCollectionViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewAdProvider.h"; sourceTree = "<group>"; };
-		4B2A0DA30E46203DD3A8D0CC4BB376B6 /* FBAdViewBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdViewBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdViewBridge.h"; sourceTree = "<group>"; };
-		4CB546EFC77E53A2E29EA484B3B48D15 /* DIOSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOSDK.debug.xcconfig; sourceTree = "<group>"; };
-		4F695AE97CAE8A1C37B57925CB55C2AA /* FBAudienceNetwork-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "FBAudienceNetwork-xcframeworks.sh"; sourceTree = "<group>"; };
-		50B7B5E24F974CF6C8DC1312FC846137 /* FBDynamicBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBDynamicBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBDynamicBannerAd.h"; sourceTree = "<group>"; };
-		5524F1CAAF4345564B989AE3D5372329 /* FBAdCompanionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdCompanionView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdCompanionView.h"; sourceTree = "<group>"; };
-		5696713BE1D6561BC96571EBD1664211 /* FBNativeAdTableViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewCellProvider.h"; sourceTree = "<group>"; };
-		5743D2712F013CE888979B04EDE2F449 /* FBRewardedInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBRewardedInterstitialAd.h"; sourceTree = "<group>"; };
-		57A5E44F3C94477BDE3C81C81D7D19F0 /* FBAdChoicesView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdChoicesView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdChoicesView.h"; sourceTree = "<group>"; };
-		587148F49F0C357A7387603FCF641C64 /* FBNativeAdCollectionViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewAdProvider.h"; sourceTree = "<group>"; };
-		5D0B78060DC7BB52274DA98D078F770C /* DIOSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = DIOSDK.xcframework; sourceTree = "<group>"; };
-		5EB8E273E3ECE4B5E5628881641E4801 /* FBMediaViewVideoRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaViewVideoRenderer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBMediaViewVideoRenderer.h"; sourceTree = "<group>"; };
-		5EFAF94AE92A24217FA5D5DE5D7B8601 /* AppLovinSDKResources.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = AppLovinSDKResources.bundle; path = "applovin-ios-sdk-12.3.1/AppLovinSDKResources.bundle"; sourceTree = "<group>"; };
-		6022923E55070A9DAB1F3CE9A50D2C9F /* FBAudienceNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetwork.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAudienceNetwork.h"; sourceTree = "<group>"; };
-		6091376DDD764DD53D5858D43E879312 /* FBAdOptionsView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdOptionsView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdOptionsView.h"; sourceTree = "<group>"; };
+		3DBCA5FB5214F35BE416316B32526BD6 /* FBAdDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdDefines.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdDefines.h"; sourceTree = "<group>"; };
+		410D7A161CDB42F0B7689FF75817B99A /* FBNativeAdsManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdsManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdsManager.h"; sourceTree = "<group>"; };
+		4324E4F194C0A24095B1FE31840E6337 /* FBAdSettings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettings.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSettings.h"; sourceTree = "<group>"; };
+		4DCB8E2F3F13889ECF1DE32D9EC9A6AB /* FBAudienceNetwork-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "FBAudienceNetwork-xcframeworks.sh"; sourceTree = "<group>"; };
+		505A14ACBC1FD761AEC248952EC4C79C /* FBRewardedVideoAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBRewardedVideoAd.h"; sourceTree = "<group>"; };
+		5125B3AE83BED951267E5B08C5C24048 /* FBNativeAdCollectionViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewAdProvider.h"; sourceTree = "<group>"; };
+		51FFA69A1242CD0FA5FBEC8863B44AD8 /* FBAdBridgeContainer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeContainer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdBridgeContainer.h"; sourceTree = "<group>"; };
+		55F6BF391DF690D360FF505D29404D2D /* FBAdSettings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettings.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSettings.h"; sourceTree = "<group>"; };
+		579D2B7871C8B40FA0B08CE21412F527 /* FBAudienceNetwork.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBAudienceNetwork.release.xcconfig; sourceTree = "<group>"; };
+		58AC7662CE3991A9627C848F61B0ED45 /* FBNativeAdBaseView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBaseView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdBaseView.h"; sourceTree = "<group>"; };
+		591A9502587904DBE02E57E5BE0E5618 /* FBInterstitialAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBInterstitialAdBridge.h"; sourceTree = "<group>"; };
+		5E2D15EADDEEB232A2A00D84C4CCEBEC /* FBNativeAdViewAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdViewAttributes.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdViewAttributes.h"; sourceTree = "<group>"; };
+		5EC75DB2B913B770A0FD93B925029BBA /* FBInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBInterstitialAd.h"; sourceTree = "<group>"; };
 		61ABCD002CB821A0AF717202AC36326E /* FBAudienceNetwork-FBAudienceNetwork */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "FBAudienceNetwork-FBAudienceNetwork"; path = FBAudienceNetwork.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
-		661BE130FFF5050D70F41BE775917893 /* FBAdUtilityBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdUtilityBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdUtilityBridge.h"; sourceTree = "<group>"; };
-		68F52A54BDE56B64DE3E37E20987C24F /* FBNativeAdBaseView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBaseView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdBaseView.h"; sourceTree = "<group>"; };
-		6ACEADBAA1267A38C6CF31C3B634430B /* FBAdExperienceConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExperienceConfig.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdExperienceConfig.h"; sourceTree = "<group>"; };
-		6CCBF3BBEE97ECD3ED944ACBB05850B3 /* FBAdIconView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdIconView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdIconView.h"; sourceTree = "<group>"; };
-		6D2C8243D63913792032E1636CC8701D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		661F3C369BEAB2B2A31DB7DC5B68A9FB /* FBAdIconView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdIconView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdIconView.h"; sourceTree = "<group>"; };
+		695604D8A5094D96BD1D1E6349F02954 /* FBRewardedInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBRewardedInterstitialAd.h"; sourceTree = "<group>"; };
 		6E24D037E46F74AD7A98D80033918BB8 /* Pods-AppLovinMediation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-AppLovinMediation-Info.plist"; sourceTree = "<group>"; };
+		6E666FEE7853C96E10D2D3B3703BDC90 /* DIOSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "DIOSDK-xcframeworks.sh"; sourceTree = "<group>"; };
 		6F9836AA448DAE64D55AE3A079644AC4 /* Pods-AppLovinMediation-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-AppLovinMediation-dummy.m"; sourceTree = "<group>"; };
-		705BF3EE084A18A56EDD263F0AF7789F /* FBAdChoicesView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdChoicesView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdChoicesView.h"; sourceTree = "<group>"; };
-		71D195C249D8FFCD269797400E1DCE95 /* FBInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBInterstitialAd.h"; sourceTree = "<group>"; };
-		72A8FDC8F8A7D74BBE64A1998F180B53 /* FBNativeAdTableViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewCellProvider.h"; sourceTree = "<group>"; };
-		760E12D2951D7935300E142A9F7FBCE4 /* FBAdImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdImage.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdImage.h"; sourceTree = "<group>"; };
-		763D8D8040CB5105C2D832679CC0382B /* FBAdIconView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdIconView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdIconView.h"; sourceTree = "<group>"; };
-		77012C4BBFEC690A7F8DC6A80684D5CC /* UIView+FBNativeAdViewTag.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+FBNativeAdViewTag.h"; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/UIView+FBNativeAdViewTag.h"; sourceTree = "<group>"; };
-		77ADBADBDDC64B41A58EEA93A7E73524 /* FBMediaView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBMediaView.h"; sourceTree = "<group>"; };
-		790CC9B24878ABF69EF6253EE1710EB3 /* FBAdOptionsView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdOptionsView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdOptionsView.h"; sourceTree = "<group>"; };
-		7D66FFC5859A804796390F58CEF33AAF /* FBAdSettingsBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettingsBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSettingsBridge.h"; sourceTree = "<group>"; };
-		84A081717457AA241061226B67915ADE /* FBNativeBannerAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeBannerAdView.h"; sourceTree = "<group>"; };
-		85CBD0E53AA3C4CE35781E8C5E5E4B7E /* FBAdSettingsBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettingsBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSettingsBridge.h"; sourceTree = "<group>"; };
-		8A97ABEF152ECD26AEB4C7D763BC8BCF /* FBAdCompanionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdCompanionView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdCompanionView.h"; sourceTree = "<group>"; };
-		8B15C33E514BA4DE049DA1A613046819 /* FBNativeAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdView.h"; sourceTree = "<group>"; };
-		8E0801B9A100F1CF3373894F8C087449 /* FBNativeAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdView.h"; sourceTree = "<group>"; };
-		8F91FF8B41BCC2567B7F8A937F9AD404 /* DIOFacebookAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOFacebookAdapter.release.xcconfig; sourceTree = "<group>"; };
+		6FDFB70256377C0DD21ACA1AD8BDC7E0 /* FBAdBridgeCommon.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeCommon.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdBridgeCommon.h"; sourceTree = "<group>"; };
+		73EB56BCDDB0EC5B1559138589A6C98F /* AppLovinSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AppLovinSDK.release.xcconfig; sourceTree = "<group>"; };
+		78CA08EBF0C9FF7D1B9401B85CDDE349 /* FBInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBInterstitialAd.h"; sourceTree = "<group>"; };
+		7A6EFA9FB7AF4A7BC1C13323C2C38F7C /* FBAdExtraHint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExtraHint.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdExtraHint.h"; sourceTree = "<group>"; };
+		7E05885F3DE0387F86846D47FE8FC533 /* FBAdExtraHint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExtraHint.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdExtraHint.h"; sourceTree = "<group>"; };
+		7EB0AFCC55ADF51295770AB59BF56FAC /* FBNativeAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAd.h"; sourceTree = "<group>"; };
+		7F485B9311BEE038581666BCFBE5E89E /* FBNativeBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeBannerAd.h"; sourceTree = "<group>"; };
+		81FCFA09B2E76A0BA862E3DBD035FF51 /* DIOFacebookAdapter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOFacebookAdapter.debug.xcconfig; sourceTree = "<group>"; };
+		8701C0A77FD974EB6AAC6EABA0866EFE /* FBNativeAdViewAttributes.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdViewAttributes.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdViewAttributes.h"; sourceTree = "<group>"; };
+		87730BBCB57EE5764C4175466CCCE4C8 /* FBNativeAdTableViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewCellProvider.h"; sourceTree = "<group>"; };
+		8973110DAE8F7D006894230DA5B6018E /* FBNativeAdTableViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewAdProvider.h"; sourceTree = "<group>"; };
+		8C6AD32B4B8951315ABDE878AABA8B0C /* FBInterstitialAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBInterstitialAdBridge.h"; sourceTree = "<group>"; };
+		8EF2E535FC892748BB636016174F99EC /* FBNativeAdTableViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewCellProvider.h"; sourceTree = "<group>"; };
+		9184F5AA4CC1725428557E9F93DF5E66 /* FBAudienceNetworkAds.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetworkAds.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAudienceNetworkAds.h"; sourceTree = "<group>"; };
+		92EA2DC2A655CD5ED03B50F6491A9145 /* FBAdSize.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSize.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSize.h"; sourceTree = "<group>"; };
 		933680797C715B353171396341AF275D /* Pods-AppLovinMediation.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-AppLovinMediation.modulemap"; sourceTree = "<group>"; };
-		93A0C42E0C2787F3B4E376103AAC9905 /* FBAdSDKNotificationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSDKNotificationManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSDKNotificationManager.h"; sourceTree = "<group>"; };
-		9529BEFF77C4CA85C25E9C653302D145 /* FBNativeAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAd.h"; sourceTree = "<group>"; };
-		95565C96A98A39F4B23DF41D6E287F88 /* FBNativeBannerAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeBannerAdView.h"; sourceTree = "<group>"; };
-		983166AC5DDA3F471CC1C65006BFC2F6 /* FBNativeAdsManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdsManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdsManager.h"; sourceTree = "<group>"; };
-		98ABA26FE954F50ECA153CF1FC1FC959 /* FBAudienceNetwork.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBAudienceNetwork.debug.xcconfig; sourceTree = "<group>"; };
-		99380175E47014E665A42034A532DEFB /* FBAudienceNetwork.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = FBAudienceNetwork.xcframework; path = Static/FBAudienceNetwork.xcframework; sourceTree = "<group>"; };
-		9B589AF46B3227E7B4DE4BE0907B0761 /* FBNativeAdBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBase.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdBase.h"; sourceTree = "<group>"; };
-		9C6068D98F8794140041D7D4F622E23F /* FBAdDefines.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdDefines.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdDefines.h"; sourceTree = "<group>"; };
+		9412898BF08E31A8DC0983CCC571368F /* FBNativeAdTableViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewAdProvider.h"; sourceTree = "<group>"; };
+		9513A55D4D983EB4A7610BB9922A86E4 /* UIView+FBNativeAdViewTag.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+FBNativeAdViewTag.h"; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/UIView+FBNativeAdViewTag.h"; sourceTree = "<group>"; };
+		96ACE4D123EC1D09206BF573A9CF46F7 /* FBNativeBannerAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeBannerAdView.h"; sourceTree = "<group>"; };
+		98F04FC70B784B427F71F35CDB9D7C11 /* DIOFacebookAdapter.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = DIOFacebookAdapter.xcframework; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		9DA48546C3D5B69D93A470DD4F2B0EFA /* FBAdBridgeCommon.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeCommon.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdBridgeCommon.h"; sourceTree = "<group>"; };
-		9F61F79BDD88EC0432F9760676391BCF /* FBMediaView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBMediaView.h"; sourceTree = "<group>"; };
-		A3C93EFBD1358742CB4F0F25E6BEC9CA /* FBRewardedVideoAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBRewardedVideoAdBridge.h"; sourceTree = "<group>"; };
-		A3F6254CF922691ED8E20F10E888170E /* FBAudienceNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetwork.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAudienceNetwork.h"; sourceTree = "<group>"; };
-		A4B3C217D45658B7CC1F65F795A27E89 /* FBAdViewBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdViewBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdViewBridge.h"; sourceTree = "<group>"; };
+		A2ACC1E1C68BFE913F1AFC1049ED6F16 /* FBMediaView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBMediaView.h"; sourceTree = "<group>"; };
+		A6D33B07A97F3529137A566126D1ED74 /* FBMediaView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBMediaView.h"; sourceTree = "<group>"; };
+		A842400ADE656FE1E4F65024C9F3F13C /* FBNativeAdBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBase.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdBase.h"; sourceTree = "<group>"; };
+		A902F8245208DB2C822082A8F8FCBFB2 /* ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist"; sourceTree = "<group>"; };
+		A9C16CE0294AB4AA93A5AE66DE3E2D05 /* FBRewardedVideoAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBRewardedVideoAdBridge.h"; sourceTree = "<group>"; };
 		AB37BAE572FCF7D6EEFE886D15778EE0 /* Pods-AppLovinMediation-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-AppLovinMediation-resources.sh"; sourceTree = "<group>"; };
-		AD6467FE309BE8C8BB4E700E82023469 /* FBAdImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdImage.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdImage.h"; sourceTree = "<group>"; };
-		B391F3EB06EAF508B96A0D94258709DC /* FBNativeAdsManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdsManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdsManager.h"; sourceTree = "<group>"; };
-		BC519195B4ED01DC146D3CC20B3CE585 /* FBAdBridgeContainer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdBridgeContainer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdBridgeContainer.h"; sourceTree = "<group>"; };
-		BCBD862A8D7CBBDDA53689AC3ABDC2FC /* FBAdExtraHint.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExtraHint.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdExtraHint.h"; sourceTree = "<group>"; };
-		BDB0964803337322760E6C2A902136E7 /* FBAdSize.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSize.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSize.h"; sourceTree = "<group>"; };
-		C00C51A7AAEE5AAA29589C952CDB46AD /* FBAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdView.h"; sourceTree = "<group>"; };
-		C154C59F9BB7EF20395D4A184A71BFFA /* FBAudienceNetworkAds.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetworkAds.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAudienceNetworkAds.h"; sourceTree = "<group>"; };
-		C2949733D4B5E48668F91ACF6CCF9B74 /* UIView+FBNativeAdViewTag.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIView+FBNativeAdViewTag.h"; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/UIView+FBNativeAdViewTag.h"; sourceTree = "<group>"; };
-		C85FAC7B68D738071D1C92109A9B5A6B /* AppLovinSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = AppLovinSDK.xcframework; path = "applovin-ios-sdk-12.3.1/AppLovinSDK.xcframework"; sourceTree = "<group>"; };
+		AD350C74BBEF2ABA0F4A32DBC35D1CB6 /* FBNativeAdBaseView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBaseView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdBaseView.h"; sourceTree = "<group>"; };
+		AD99324502204E4D56C123360AAFBBAE /* FBAudienceNetworkAds.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetworkAds.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAudienceNetworkAds.h"; sourceTree = "<group>"; };
+		AE96271094C996AF1E71DC716DABD8EA /* FBAudienceNetwork.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBAudienceNetwork.debug.xcconfig; sourceTree = "<group>"; };
+		AF06A4AF73B7B08156D041062F5C3A3C /* FBAdCompanionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdCompanionView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdCompanionView.h"; sourceTree = "<group>"; };
+		B5B7AAD41F651928151FF3C35332072A /* FBAudienceNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetwork.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAudienceNetwork.h"; sourceTree = "<group>"; };
+		B6C8D37114D760003BA1086BF17B021F /* FBAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdView.h"; sourceTree = "<group>"; };
+		B6E6DECA3F7F3C91730CBA1F1A91DA96 /* FBAdExperienceConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExperienceConfig.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdExperienceConfig.h"; sourceTree = "<group>"; };
+		BA107916388674851FAC50D38DCB973B /* FBAudienceNetwork.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetwork.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAudienceNetwork.h"; sourceTree = "<group>"; };
+		BB34D4F339680F77BF35C9D4FE4E4B44 /* DIOFacebookAdapter-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "DIOFacebookAdapter-xcframeworks.sh"; sourceTree = "<group>"; };
+		BD8FDD43A2A57FB338A559AFFEB0B14B /* FBAdUtilityBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdUtilityBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdUtilityBridge.h"; sourceTree = "<group>"; };
+		BFA6340A5E4F1D551F6C1117E6238E99 /* FBDynamicBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBDynamicBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBDynamicBannerAd.h"; sourceTree = "<group>"; };
+		C02FB7D3ED087DB571D0E8E1FA4F43E4 /* DIOSDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOSDK.debug.xcconfig; sourceTree = "<group>"; };
+		C183ABB8607EEEBDD8C99F9B3B959BC2 /* DIOFacebookAdapter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = DIOFacebookAdapter.release.xcconfig; sourceTree = "<group>"; };
+		C1D4BA68CC557A63488609EC5E978954 /* FBAdImage.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdImage.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdImage.h"; sourceTree = "<group>"; };
+		C225E107BB3AB30DD0DD349686732802 /* FBAdSettingsBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettingsBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSettingsBridge.h"; sourceTree = "<group>"; };
+		C4F62B2D496672EF8C15CA47F50982B8 /* FBMediaViewVideoRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaViewVideoRenderer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBMediaViewVideoRenderer.h"; sourceTree = "<group>"; };
+		C63E600F30C9EA1E754052893394BBF8 /* FBMediaViewVideoRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaViewVideoRenderer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBMediaViewVideoRenderer.h"; sourceTree = "<group>"; };
+		C766518CAB755BFF8DBBD21AA16E7F3F /* AppLovinSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = AppLovinSDK.xcframework; path = "applovin-ios-sdk-12.3.1/AppLovinSDK.xcframework"; sourceTree = "<group>"; };
+		C8659EBE7836855A2D23E7C36D1399CD /* FBAdViewBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdViewBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdViewBridge.h"; sourceTree = "<group>"; };
 		C8AF39A8FBA69180CB98329753B5AB7F /* Pods-AppLovinMediation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-AppLovinMediation.debug.xcconfig"; sourceTree = "<group>"; };
-		CF23821D6365499C97EED548630A8666 /* DIOFacebookAdapter-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "DIOFacebookAdapter-xcframeworks.sh"; sourceTree = "<group>"; };
-		D03C4EC4635469A991A8AF11C520E551 /* AppLovinSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "AppLovinSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		CA34C08841BA1F12B685F04B62AD33B4 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		CC6C1A22535C7C3233273FCAB23CC4AF /* FBAdOptionsView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdOptionsView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdOptionsView.h"; sourceTree = "<group>"; };
+		D0153373E3520F2F82D96F045F6FA507 /* FBNativeAdScrollView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdScrollView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdScrollView.h"; sourceTree = "<group>"; };
 		D0A44229C11F7A1EB60728FDEF6C017D /* Pods-AppLovinMediation-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-AppLovinMediation-acknowledgements.markdown"; sourceTree = "<group>"; };
-		D2EB44A8CC4D34D6E6B3CA434F08B3F3 /* AppLovinSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AppLovinSDK.release.xcconfig; sourceTree = "<group>"; };
-		DB5E8B7CA25420AEB4D2B1506DADBC06 /* FBNativeAdTableViewAdProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdTableViewAdProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdTableViewAdProvider.h"; sourceTree = "<group>"; };
-		DBAA59EFFB09B03D8351BE36C776FF72 /* FBAudienceNetworkAds.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAudienceNetworkAds.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAudienceNetworkAds.h"; sourceTree = "<group>"; };
-		DBEBA520245536EE4C74A9875CAB75C2 /* FBMediaViewVideoRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBMediaViewVideoRenderer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBMediaViewVideoRenderer.h"; sourceTree = "<group>"; };
-		DC77994E3F2193D76507B7C9AF83FE8C /* FBNativeAdBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBase.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdBase.h"; sourceTree = "<group>"; };
-		DF6A74E42324EB62463A7C0E83B4332D /* FBDynamicBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBDynamicBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBDynamicBannerAd.h"; sourceTree = "<group>"; };
-		E2C20BB90C54C81340022D6C91FD0EBD /* FBInterstitialAdBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBInterstitialAdBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBInterstitialAdBridge.h"; sourceTree = "<group>"; };
-		EE3322EF0986C8689E55334C8E598C1F /* FBAudienceNetwork.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBAudienceNetwork.release.xcconfig; sourceTree = "<group>"; };
-		EEFB3B7C07878921F9EDC0E2D5B9DE99 /* FBAdSettings.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSettings.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSettings.h"; sourceTree = "<group>"; };
-		F075D3ACFAA7F942276911C83AD81341 /* FBNativeBannerAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeBannerAd.h"; sourceTree = "<group>"; };
-		F1266ECFD4F6D98DF01E96CB58BA2EE3 /* FBANAdVideoRenderer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBANAdVideoRenderer.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBANAdVideoRenderer.h"; sourceTree = "<group>"; };
-		F725528AB40EF03A56FB71BA58F3B513 /* DIOSDK-xcframeworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "DIOSDK-xcframeworks.sh"; sourceTree = "<group>"; };
+		D1AB713112CC4238281875185B6B21DC /* FBNativeAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAd.h"; sourceTree = "<group>"; };
+		D3567755578DAD3E1D9F82DFC7262D49 /* FBRewardedVideoAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedVideoAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBRewardedVideoAd.h"; sourceTree = "<group>"; };
+		D601DF65843470933EC94460D27F639A /* FBAdExperienceConfig.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdExperienceConfig.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdExperienceConfig.h"; sourceTree = "<group>"; };
+		D90296F1B6A89EBAB1ECE7A3EFF46294 /* FBNativeAdCollectionViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewCellProvider.h"; sourceTree = "<group>"; };
+		DE590A787C405A8B6BDF8814A03DFA62 /* FBNativeAdCollectionViewCellProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdCollectionViewCellProvider.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdCollectionViewCellProvider.h"; sourceTree = "<group>"; };
+		DF46C46FB431FEA27601B008280E2BBB /* FBAdChoicesView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdChoicesView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdChoicesView.h"; sourceTree = "<group>"; };
+		E558DE4A2FE7AF3F2DE04A6088508634 /* FBRewardedInterstitialAd.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBRewardedInterstitialAd.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBRewardedInterstitialAd.h"; sourceTree = "<group>"; };
+		E90CE2DED0C9EEBDFF90ABAEA80CE262 /* FBAdCompanionView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdCompanionView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdCompanionView.h"; sourceTree = "<group>"; };
+		E9AD65D55A3313FD385D70655296219A /* FBAdSDKNotificationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSDKNotificationManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdSDKNotificationManager.h"; sourceTree = "<group>"; };
+		E9D1DF958231361559E5D66AE456A0C8 /* FBAdViewBridge.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdViewBridge.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdViewBridge.h"; sourceTree = "<group>"; };
+		EA488A7BB560457131FB685B638890FE /* FBNativeAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeAdView.h"; sourceTree = "<group>"; };
+		F081DC1DC0E1A4224FFBE0309274D044 /* DIOSDK.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; path = DIOSDK.xcframework; sourceTree = "<group>"; };
+		F27AA3A1DECD968ABB5D7E258D1ADFA8 /* FBNativeBannerAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeBannerAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBNativeBannerAdView.h"; sourceTree = "<group>"; };
+		F47D857A7D606522B6F88FA16239737C /* FBAdView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdView.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64/FBAudienceNetwork.framework/Headers/FBAdView.h"; sourceTree = "<group>"; };
+		F53FCC243C1DE927F1EA591F798CFA0E /* FBNativeAdBase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBNativeAdBase.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBNativeAdBase.h"; sourceTree = "<group>"; };
+		FFAE5ACA95A31742EF49A11D2AC26ABA /* FBAdSDKNotificationManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBAdSDKNotificationManager.h; path = "Static/FBAudienceNetwork.xcframework/ios-arm64_x86_64-simulator/FBAudienceNetwork.framework/Headers/FBAdSDKNotificationManager.h"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		8B8F35C4559E8DAACBB87CB4FB498398 /* Frameworks */ = {
+		E502CD756F41CBD20D54FB313553334B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -250,42 +248,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		02524C80148034D82591087609E73916 /* Frameworks */ = {
+		19DF07E2870B8D2ED995EF1D2CDFBCE3 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				C85FAC7B68D738071D1C92109A9B5A6B /* AppLovinSDK.xcframework */,
+				C766518CAB755BFF8DBBD21AA16E7F3F /* AppLovinSDK.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		0613B8E0A4185DE1C547B473D42B9195 /* AppLovinSDK */ = {
+		1DC7D22F3C15FFEB9B8687A836DD1ED5 /* DIOSDK */ = {
 			isa = PBXGroup;
 			children = (
-				02524C80148034D82591087609E73916 /* Frameworks */,
-				9E229ECC0F72485239C6DA21721540EE /* Resources */,
-				48B1A3D3A7B44938B7E119D62FF64272 /* Support Files */,
+				425936C34F0ECB5818A1880D071E6B0D /* Frameworks */,
+				A942280C9C20043987DD96FB7C08B506 /* Support Files */,
 			);
-			name = AppLovinSDK;
-			path = AppLovinSDK;
+			name = DIOSDK;
+			path = DIOSDK;
 			sourceTree = "<group>";
 		};
-		0B51641A1E00C2F9AE44ED0339B4DFE3 /* Frameworks */ = {
+		30748E7D46701253D1FCA2DFB8CAB677 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				99380175E47014E665A42034A532DEFB /* FBAudienceNetwork.xcframework */,
+				D32A5144D2D8B8D5B9FEB42130B2B777 /* AppLovinSDK */,
+				D8FFA54F2F698A08EC718DADBB0660AF /* DIOFacebookAdapter */,
+				1DC7D22F3C15FFEB9B8687A836DD1ED5 /* DIOSDK */,
+				5A4495E6A4C66B1120E8016EA4583CC9 /* FBAudienceNetwork */,
 			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		290E72FF6342ACC2ECE60C8A1F04AD9B /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				F725528AB40EF03A56FB71BA58F3B513 /* DIOSDK-xcframeworks.sh */,
-				4CB546EFC77E53A2E29EA484B3B48D15 /* DIOSDK.debug.xcconfig */,
-				1057678F4B484A69EC168E9D740E1A73 /* DIOSDK.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Target Support Files/DIOSDK";
+			name = Pods;
 			sourceTree = "<group>";
 		};
 		36526019D1013CD7A88A1EB4A65357F3 /* Pods-AppLovinMediation */ = {
@@ -306,180 +295,160 @@
 			path = "Target Support Files/Pods-AppLovinMediation";
 			sourceTree = "<group>";
 		};
-		3E795F26F171276C1C97297D645F1588 /* FBAudienceNetwork */ = {
+		3B11A43197B6DE9F3CF0B6461026A8E1 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				9DA48546C3D5B69D93A470DD4F2B0EFA /* FBAdBridgeCommon.h */,
-				01DA022EC2F8049E92CD032E6F1EBCC5 /* FBAdBridgeCommon.h */,
-				416ED2FB648C0F23ED24ABB8A17E0AE7 /* FBAdBridgeContainer.h */,
-				BC519195B4ED01DC146D3CC20B3CE585 /* FBAdBridgeContainer.h */,
-				705BF3EE084A18A56EDD263F0AF7789F /* FBAdChoicesView.h */,
-				57A5E44F3C94477BDE3C81C81D7D19F0 /* FBAdChoicesView.h */,
-				5524F1CAAF4345564B989AE3D5372329 /* FBAdCompanionView.h */,
-				8A97ABEF152ECD26AEB4C7D763BC8BCF /* FBAdCompanionView.h */,
-				9C6068D98F8794140041D7D4F622E23F /* FBAdDefines.h */,
-				2ED6CC65DF110F0372B4028F6A81F8B3 /* FBAdDefines.h */,
-				23F1931DC845A01466082A40007040C8 /* FBAdExperienceConfig.h */,
-				6ACEADBAA1267A38C6CF31C3B634430B /* FBAdExperienceConfig.h */,
-				BCBD862A8D7CBBDDA53689AC3ABDC2FC /* FBAdExtraHint.h */,
-				4829F9B417E1F7E392FB519B5E68807F /* FBAdExtraHint.h */,
-				6CCBF3BBEE97ECD3ED944ACBB05850B3 /* FBAdIconView.h */,
-				763D8D8040CB5105C2D832679CC0382B /* FBAdIconView.h */,
-				AD6467FE309BE8C8BB4E700E82023469 /* FBAdImage.h */,
-				760E12D2951D7935300E142A9F7FBCE4 /* FBAdImage.h */,
-				6091376DDD764DD53D5858D43E879312 /* FBAdOptionsView.h */,
-				790CC9B24878ABF69EF6253EE1710EB3 /* FBAdOptionsView.h */,
-				93A0C42E0C2787F3B4E376103AAC9905 /* FBAdSDKNotificationManager.h */,
-				44649150965BB13D6FDEA2B40D07DBD0 /* FBAdSDKNotificationManager.h */,
-				34AB545CD177A8DF28EFC403BFFFB5F1 /* FBAdSettings.h */,
-				EEFB3B7C07878921F9EDC0E2D5B9DE99 /* FBAdSettings.h */,
-				85CBD0E53AA3C4CE35781E8C5E5E4B7E /* FBAdSettingsBridge.h */,
-				7D66FFC5859A804796390F58CEF33AAF /* FBAdSettingsBridge.h */,
-				BDB0964803337322760E6C2A902136E7 /* FBAdSize.h */,
-				2699F64DDE0F9CBD77CDF9C81CFCD903 /* FBAdSize.h */,
-				661BE130FFF5050D70F41BE775917893 /* FBAdUtilityBridge.h */,
-				1934BDECF982F77A05DBEDCD942663A6 /* FBAdUtilityBridge.h */,
-				4222B8D8016E51CC34898E765903F1EC /* FBAdView.h */,
-				C00C51A7AAEE5AAA29589C952CDB46AD /* FBAdView.h */,
-				A4B3C217D45658B7CC1F65F795A27E89 /* FBAdViewBridge.h */,
-				4B2A0DA30E46203DD3A8D0CC4BB376B6 /* FBAdViewBridge.h */,
-				F1266ECFD4F6D98DF01E96CB58BA2EE3 /* FBANAdVideoRenderer.h */,
-				3A0028657787375A0B53B07CC80580CB /* FBANAdVideoRenderer.h */,
-				6022923E55070A9DAB1F3CE9A50D2C9F /* FBAudienceNetwork.h */,
-				A3F6254CF922691ED8E20F10E888170E /* FBAudienceNetwork.h */,
-				C154C59F9BB7EF20395D4A184A71BFFA /* FBAudienceNetworkAds.h */,
-				DBAA59EFFB09B03D8351BE36C776FF72 /* FBAudienceNetworkAds.h */,
-				DF6A74E42324EB62463A7C0E83B4332D /* FBDynamicBannerAd.h */,
-				50B7B5E24F974CF6C8DC1312FC846137 /* FBDynamicBannerAd.h */,
-				2EB89D772A0F9874C75623BCA387BDA1 /* FBInterstitialAd.h */,
-				71D195C249D8FFCD269797400E1DCE95 /* FBInterstitialAd.h */,
-				E2C20BB90C54C81340022D6C91FD0EBD /* FBInterstitialAdBridge.h */,
-				0710A78CDEF68AFE7248F415E82CC490 /* FBInterstitialAdBridge.h */,
-				9F61F79BDD88EC0432F9760676391BCF /* FBMediaView.h */,
-				77ADBADBDDC64B41A58EEA93A7E73524 /* FBMediaView.h */,
-				5EB8E273E3ECE4B5E5628881641E4801 /* FBMediaViewVideoRenderer.h */,
-				DBEBA520245536EE4C74A9875CAB75C2 /* FBMediaViewVideoRenderer.h */,
-				9529BEFF77C4CA85C25E9C653302D145 /* FBNativeAd.h */,
-				16CA418BC382212BA06463E55732CFB5 /* FBNativeAd.h */,
-				9B589AF46B3227E7B4DE4BE0907B0761 /* FBNativeAdBase.h */,
-				DC77994E3F2193D76507B7C9AF83FE8C /* FBNativeAdBase.h */,
-				3659D5BB2D4DFE5A2C03898B4FA4F73A /* FBNativeAdBaseView.h */,
-				68F52A54BDE56B64DE3E37E20987C24F /* FBNativeAdBaseView.h */,
-				587148F49F0C357A7387603FCF641C64 /* FBNativeAdCollectionViewAdProvider.h */,
-				4853734640C8171E0243EBBF38478C85 /* FBNativeAdCollectionViewAdProvider.h */,
-				03257C1500E8771F7A447B0ED23C3BCA /* FBNativeAdCollectionViewCellProvider.h */,
-				11C87EB48F276E0264D154576AD0CB46 /* FBNativeAdCollectionViewCellProvider.h */,
-				0213404AABCA40DDB78FEC6B91E6435F /* FBNativeAdScrollView.h */,
-				368FBAFDA0C3F05C0B8712EDADEBA9AC /* FBNativeAdScrollView.h */,
-				983166AC5DDA3F471CC1C65006BFC2F6 /* FBNativeAdsManager.h */,
-				B391F3EB06EAF508B96A0D94258709DC /* FBNativeAdsManager.h */,
-				0CA7F222639A1C8BD333263C97C05052 /* FBNativeAdTableViewAdProvider.h */,
-				DB5E8B7CA25420AEB4D2B1506DADBC06 /* FBNativeAdTableViewAdProvider.h */,
-				72A8FDC8F8A7D74BBE64A1998F180B53 /* FBNativeAdTableViewCellProvider.h */,
-				5696713BE1D6561BC96571EBD1664211 /* FBNativeAdTableViewCellProvider.h */,
-				8E0801B9A100F1CF3373894F8C087449 /* FBNativeAdView.h */,
-				8B15C33E514BA4DE049DA1A613046819 /* FBNativeAdView.h */,
-				18428A2830A3815EE6E13DB6A9DC8B06 /* FBNativeAdViewAttributes.h */,
-				0CC8BD913283D89889DCC17B853975BC /* FBNativeAdViewAttributes.h */,
-				3AEB82A5F368337B8D83D41CD38B50E8 /* FBNativeBannerAd.h */,
-				F075D3ACFAA7F942276911C83AD81341 /* FBNativeBannerAd.h */,
-				84A081717457AA241061226B67915ADE /* FBNativeBannerAdView.h */,
-				95565C96A98A39F4B23DF41D6E287F88 /* FBNativeBannerAdView.h */,
-				5743D2712F013CE888979B04EDE2F449 /* FBRewardedInterstitialAd.h */,
-				08BF77998E7443F0BB0735900792CABB /* FBRewardedInterstitialAd.h */,
-				0FC8192D3DDD5F06FEA5FA49BFFE82B8 /* FBRewardedVideoAd.h */,
-				111EB2D1CD70A581512316F207C1DFDD /* FBRewardedVideoAd.h */,
-				A3C93EFBD1358742CB4F0F25E6BEC9CA /* FBRewardedVideoAdBridge.h */,
-				25F0755709DFA7125DC4B709B2891E28 /* FBRewardedVideoAdBridge.h */,
-				C2949733D4B5E48668F91ACF6CCF9B74 /* UIView+FBNativeAdViewTag.h */,
-				77012C4BBFEC690A7F8DC6A80684D5CC /* UIView+FBNativeAdViewTag.h */,
-				0B51641A1E00C2F9AE44ED0339B4DFE3 /* Frameworks */,
-				88236A7CC4138F9EE35F23693136CE3A /* Resources */,
-				857B15D106977A847BBA5FE3C4AB6C36 /* Support Files */,
-			);
-			name = FBAudienceNetwork;
-			path = FBAudienceNetwork;
-			sourceTree = "<group>";
-		};
-		48B1A3D3A7B44938B7E119D62FF64272 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				D03C4EC4635469A991A8AF11C520E551 /* AppLovinSDK-xcframeworks.sh */,
-				0385E358747955571876B9400EA7F002 /* AppLovinSDK.debug.xcconfig */,
-				D2EB44A8CC4D34D6E6B3CA434F08B3F3 /* AppLovinSDK.release.xcconfig */,
+				BB34D4F339680F77BF35C9D4FE4E4B44 /* DIOFacebookAdapter-xcframeworks.sh */,
+				81FCFA09B2E76A0BA862E3DBD035FF51 /* DIOFacebookAdapter.debug.xcconfig */,
+				C183ABB8607EEEBDD8C99F9B3B959BC2 /* DIOFacebookAdapter.release.xcconfig */,
 			);
 			name = "Support Files";
-			path = "../Target Support Files/AppLovinSDK";
+			path = "../Target Support Files/DIOFacebookAdapter";
 			sourceTree = "<group>";
 		};
-		530EDD1B69B80C68DA7B2905B9F83B15 /* DIOFacebookAdapter */ = {
+		41F6467390231DA3E9A2AEACBF1DF937 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				D4CB328BE5AD8925CEC78C4409784AA1 /* Frameworks */,
-				9A02A398FF6BE7B3897E31F3660F1A93 /* Support Files */,
-			);
-			name = DIOFacebookAdapter;
-			path = DIOFacebookAdapter;
-			sourceTree = "<group>";
-		};
-		692A92CDC66C48FB213DD67651A3A904 /* DIOSDK */ = {
-			isa = PBXGroup;
-			children = (
-				776C664AC40D8C4E171885ACA8E0421E /* Frameworks */,
-				290E72FF6342ACC2ECE60C8A1F04AD9B /* Support Files */,
-			);
-			name = DIOSDK;
-			path = DIOSDK;
-			sourceTree = "<group>";
-		};
-		723295720B29E273F6F401F73C92FBBD /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				0613B8E0A4185DE1C547B473D42B9195 /* AppLovinSDK */,
-				530EDD1B69B80C68DA7B2905B9F83B15 /* DIOFacebookAdapter */,
-				692A92CDC66C48FB213DD67651A3A904 /* DIOSDK */,
-				3E795F26F171276C1C97297D645F1588 /* FBAudienceNetwork */,
-			);
-			name = Pods;
-			sourceTree = "<group>";
-		};
-		776C664AC40D8C4E171885ACA8E0421E /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				5D0B78060DC7BB52274DA98D078F770C /* DIOSDK.xcframework */,
+				98F04FC70B784B427F71F35CDB9D7C11 /* DIOFacebookAdapter.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		857B15D106977A847BBA5FE3C4AB6C36 /* Support Files */ = {
+		425936C34F0ECB5818A1880D071E6B0D /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				4F695AE97CAE8A1C37B57925CB55C2AA /* FBAudienceNetwork-xcframeworks.sh */,
-				98ABA26FE954F50ECA153CF1FC1FC959 /* FBAudienceNetwork.debug.xcconfig */,
-				EE3322EF0986C8689E55334C8E598C1F /* FBAudienceNetwork.release.xcconfig */,
-				261B97259D0D9F22332A00E0802A08BD /* ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist */,
+				F081DC1DC0E1A4224FFBE0309274D044 /* DIOSDK.xcframework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4B542CE825AF8D9BC50DAC3A0ED5CC34 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CA34C08841BA1F12B685F04B62AD33B4 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		4F6605045D140A2157AAA003B37E2DB2 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				4DCB8E2F3F13889ECF1DE32D9EC9A6AB /* FBAudienceNetwork-xcframeworks.sh */,
+				AE96271094C996AF1E71DC716DABD8EA /* FBAudienceNetwork.debug.xcconfig */,
+				579D2B7871C8B40FA0B08CE21412F527 /* FBAudienceNetwork.release.xcconfig */,
+				A902F8245208DB2C822082A8F8FCBFB2 /* ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist */,
 			);
 			name = "Support Files";
 			path = "../Target Support Files/FBAudienceNetwork";
 			sourceTree = "<group>";
 		};
-		88236A7CC4138F9EE35F23693136CE3A /* Resources */ = {
+		529E0EFA798CAA7D93276B4C1831ED90 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				6D2C8243D63913792032E1636CC8701D /* PrivacyInfo.xcprivacy */,
+				2AE378182833F51E24C52552D1FBE7EE /* AppLovinSDKResources.bundle */,
 			);
 			name = Resources;
 			sourceTree = "<group>";
 		};
-		9A02A398FF6BE7B3897E31F3660F1A93 /* Support Files */ = {
+		5A4495E6A4C66B1120E8016EA4583CC9 /* FBAudienceNetwork */ = {
 			isa = PBXGroup;
 			children = (
-				CF23821D6365499C97EED548630A8666 /* DIOFacebookAdapter-xcframeworks.sh */,
-				09E6EDEA12A7D8A236D144D10B1C2FBB /* DIOFacebookAdapter.debug.xcconfig */,
-				8F91FF8B41BCC2567B7F8A937F9AD404 /* DIOFacebookAdapter.release.xcconfig */,
+				6FDFB70256377C0DD21ACA1AD8BDC7E0 /* FBAdBridgeCommon.h */,
+				353403B7A4D72DA538682D6177DD6234 /* FBAdBridgeCommon.h */,
+				51FFA69A1242CD0FA5FBEC8863B44AD8 /* FBAdBridgeContainer.h */,
+				00EB93C0632375795942444195A89F17 /* FBAdBridgeContainer.h */,
+				DF46C46FB431FEA27601B008280E2BBB /* FBAdChoicesView.h */,
+				346D5E7674B3EA5A335D66215B01900B /* FBAdChoicesView.h */,
+				E90CE2DED0C9EEBDFF90ABAEA80CE262 /* FBAdCompanionView.h */,
+				AF06A4AF73B7B08156D041062F5C3A3C /* FBAdCompanionView.h */,
+				01B27C681F63633C6F81BC4772ACFC6C /* FBAdDefines.h */,
+				3DBCA5FB5214F35BE416316B32526BD6 /* FBAdDefines.h */,
+				D601DF65843470933EC94460D27F639A /* FBAdExperienceConfig.h */,
+				B6E6DECA3F7F3C91730CBA1F1A91DA96 /* FBAdExperienceConfig.h */,
+				7E05885F3DE0387F86846D47FE8FC533 /* FBAdExtraHint.h */,
+				7A6EFA9FB7AF4A7BC1C13323C2C38F7C /* FBAdExtraHint.h */,
+				0BC1BC92A31CB46F9EC9994476A6B0DE /* FBAdIconView.h */,
+				661F3C369BEAB2B2A31DB7DC5B68A9FB /* FBAdIconView.h */,
+				C1D4BA68CC557A63488609EC5E978954 /* FBAdImage.h */,
+				18865282AFD3A27E69FCD691DFFD57C4 /* FBAdImage.h */,
+				CC6C1A22535C7C3233273FCAB23CC4AF /* FBAdOptionsView.h */,
+				0EB24E2CBED86304BD1237C33BBCAA02 /* FBAdOptionsView.h */,
+				E9AD65D55A3313FD385D70655296219A /* FBAdSDKNotificationManager.h */,
+				FFAE5ACA95A31742EF49A11D2AC26ABA /* FBAdSDKNotificationManager.h */,
+				55F6BF391DF690D360FF505D29404D2D /* FBAdSettings.h */,
+				4324E4F194C0A24095B1FE31840E6337 /* FBAdSettings.h */,
+				28BB4CE1953425ED6E23325D56CAF929 /* FBAdSettingsBridge.h */,
+				C225E107BB3AB30DD0DD349686732802 /* FBAdSettingsBridge.h */,
+				20219EE71D3FBA641ED6A211AD6CF998 /* FBAdSize.h */,
+				92EA2DC2A655CD5ED03B50F6491A9145 /* FBAdSize.h */,
+				0768DFB2231502FF851235A8475EB1E4 /* FBAdUtilityBridge.h */,
+				BD8FDD43A2A57FB338A559AFFEB0B14B /* FBAdUtilityBridge.h */,
+				F47D857A7D606522B6F88FA16239737C /* FBAdView.h */,
+				B6C8D37114D760003BA1086BF17B021F /* FBAdView.h */,
+				E9D1DF958231361559E5D66AE456A0C8 /* FBAdViewBridge.h */,
+				C8659EBE7836855A2D23E7C36D1399CD /* FBAdViewBridge.h */,
+				BA107916388674851FAC50D38DCB973B /* FBAudienceNetwork.h */,
+				B5B7AAD41F651928151FF3C35332072A /* FBAudienceNetwork.h */,
+				9184F5AA4CC1725428557E9F93DF5E66 /* FBAudienceNetworkAds.h */,
+				AD99324502204E4D56C123360AAFBBAE /* FBAudienceNetworkAds.h */,
+				3695660D3C0A72C2D39A8C5A01ED8E48 /* FBDynamicBannerAd.h */,
+				BFA6340A5E4F1D551F6C1117E6238E99 /* FBDynamicBannerAd.h */,
+				78CA08EBF0C9FF7D1B9401B85CDDE349 /* FBInterstitialAd.h */,
+				5EC75DB2B913B770A0FD93B925029BBA /* FBInterstitialAd.h */,
+				591A9502587904DBE02E57E5BE0E5618 /* FBInterstitialAdBridge.h */,
+				8C6AD32B4B8951315ABDE878AABA8B0C /* FBInterstitialAdBridge.h */,
+				A6D33B07A97F3529137A566126D1ED74 /* FBMediaView.h */,
+				A2ACC1E1C68BFE913F1AFC1049ED6F16 /* FBMediaView.h */,
+				C4F62B2D496672EF8C15CA47F50982B8 /* FBMediaViewVideoRenderer.h */,
+				C63E600F30C9EA1E754052893394BBF8 /* FBMediaViewVideoRenderer.h */,
+				7EB0AFCC55ADF51295770AB59BF56FAC /* FBNativeAd.h */,
+				D1AB713112CC4238281875185B6B21DC /* FBNativeAd.h */,
+				A842400ADE656FE1E4F65024C9F3F13C /* FBNativeAdBase.h */,
+				F53FCC243C1DE927F1EA591F798CFA0E /* FBNativeAdBase.h */,
+				AD350C74BBEF2ABA0F4A32DBC35D1CB6 /* FBNativeAdBaseView.h */,
+				58AC7662CE3991A9627C848F61B0ED45 /* FBNativeAdBaseView.h */,
+				5125B3AE83BED951267E5B08C5C24048 /* FBNativeAdCollectionViewAdProvider.h */,
+				06877A7BDF5ACB7C315872AB5F48397B /* FBNativeAdCollectionViewAdProvider.h */,
+				DE590A787C405A8B6BDF8814A03DFA62 /* FBNativeAdCollectionViewCellProvider.h */,
+				D90296F1B6A89EBAB1ECE7A3EFF46294 /* FBNativeAdCollectionViewCellProvider.h */,
+				D0153373E3520F2F82D96F045F6FA507 /* FBNativeAdScrollView.h */,
+				0BF023279B9669DE21B82ED26A4F4B03 /* FBNativeAdScrollView.h */,
+				1F43374541147E40C75570CDA8015FFF /* FBNativeAdsManager.h */,
+				410D7A161CDB42F0B7689FF75817B99A /* FBNativeAdsManager.h */,
+				8973110DAE8F7D006894230DA5B6018E /* FBNativeAdTableViewAdProvider.h */,
+				9412898BF08E31A8DC0983CCC571368F /* FBNativeAdTableViewAdProvider.h */,
+				87730BBCB57EE5764C4175466CCCE4C8 /* FBNativeAdTableViewCellProvider.h */,
+				8EF2E535FC892748BB636016174F99EC /* FBNativeAdTableViewCellProvider.h */,
+				EA488A7BB560457131FB685B638890FE /* FBNativeAdView.h */,
+				22E8B465909FD7FE3189A981391658DF /* FBNativeAdView.h */,
+				8701C0A77FD974EB6AAC6EABA0866EFE /* FBNativeAdViewAttributes.h */,
+				5E2D15EADDEEB232A2A00D84C4CCEBEC /* FBNativeAdViewAttributes.h */,
+				29380FFA65CD35F01697324A031CC718 /* FBNativeBannerAd.h */,
+				7F485B9311BEE038581666BCFBE5E89E /* FBNativeBannerAd.h */,
+				F27AA3A1DECD968ABB5D7E258D1ADFA8 /* FBNativeBannerAdView.h */,
+				96ACE4D123EC1D09206BF573A9CF46F7 /* FBNativeBannerAdView.h */,
+				695604D8A5094D96BD1D1E6349F02954 /* FBRewardedInterstitialAd.h */,
+				E558DE4A2FE7AF3F2DE04A6088508634 /* FBRewardedInterstitialAd.h */,
+				505A14ACBC1FD761AEC248952EC4C79C /* FBRewardedVideoAd.h */,
+				D3567755578DAD3E1D9F82DFC7262D49 /* FBRewardedVideoAd.h */,
+				10B8A68B7A4BE5AB2CD735A86AA38B73 /* FBRewardedVideoAdBridge.h */,
+				A9C16CE0294AB4AA93A5AE66DE3E2D05 /* FBRewardedVideoAdBridge.h */,
+				0B28C31382D90CB7712A42109958A200 /* UIView+FBNativeAdViewTag.h */,
+				9513A55D4D983EB4A7610BB9922A86E4 /* UIView+FBNativeAdViewTag.h */,
+				75CD1009CC40415928A5CC5F471D59E4 /* Frameworks */,
+				4B542CE825AF8D9BC50DAC3A0ED5CC34 /* Resources */,
+				4F6605045D140A2157AAA003B37E2DB2 /* Support Files */,
 			);
-			name = "Support Files";
-			path = "../Target Support Files/DIOFacebookAdapter";
+			name = FBAudienceNetwork;
+			path = FBAudienceNetwork;
+			sourceTree = "<group>";
+		};
+		75CD1009CC40415928A5CC5F471D59E4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				05A36A64E0382922B0DC1DD151B8F22F /* FBAudienceNetwork.xcframework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		9AC8A654940401CEB74421EBC2CD4D72 /* Products */ = {
@@ -491,12 +460,26 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		9E229ECC0F72485239C6DA21721540EE /* Resources */ = {
+		A942280C9C20043987DD96FB7C08B506 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				5EFAF94AE92A24217FA5D5DE5D7B8601 /* AppLovinSDKResources.bundle */,
+				6E666FEE7853C96E10D2D3B3703BDC90 /* DIOSDK-xcframeworks.sh */,
+				C02FB7D3ED087DB571D0E8E1FA4F43E4 /* DIOSDK.debug.xcconfig */,
+				0660F8A5020C566B3D87B74FAF0D4BF2 /* DIOSDK.release.xcconfig */,
 			);
-			name = Resources;
+			name = "Support Files";
+			path = "../Target Support Files/DIOSDK";
+			sourceTree = "<group>";
+		};
+		B5B9AF6F160F1051C7FFD4E14680C877 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				104914D0AF2B2BFCB848FA8670D68388 /* AppLovinSDK-xcframeworks.sh */,
+				3AD8646B358EA55E4361D3D739C87023 /* AppLovinSDK.debug.xcconfig */,
+				73EB56BCDDB0EC5B1559138589A6C98F /* AppLovinSDK.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AppLovinSDK";
 			sourceTree = "<group>";
 		};
 		BEFB6C918A11424B41B337AFD8259FEE /* Targets Support Files */ = {
@@ -512,7 +495,7 @@
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				723295720B29E273F6F401F73C92FBBD /* Pods */,
+				30748E7D46701253D1FCA2DFB8CAB677 /* Pods */,
 				9AC8A654940401CEB74421EBC2CD4D72 /* Products */,
 				BEFB6C918A11424B41B337AFD8259FEE /* Targets Support Files */,
 			);
@@ -526,12 +509,25 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		D4CB328BE5AD8925CEC78C4409784AA1 /* Frameworks */ = {
+		D32A5144D2D8B8D5B9FEB42130B2B777 /* AppLovinSDK */ = {
 			isa = PBXGroup;
 			children = (
-				283EA7D5775323CD89FB876CC2B72E5B /* DIOFacebookAdapter.xcframework */,
+				19DF07E2870B8D2ED995EF1D2CDFBCE3 /* Frameworks */,
+				529E0EFA798CAA7D93276B4C1831ED90 /* Resources */,
+				B5B9AF6F160F1051C7FFD4E14680C877 /* Support Files */,
 			);
-			name = Frameworks;
+			name = AppLovinSDK;
+			path = AppLovinSDK;
+			sourceTree = "<group>";
+		};
+		D8FFA54F2F698A08EC718DADBB0660AF /* DIOFacebookAdapter */ = {
+			isa = PBXGroup;
+			children = (
+				41F6467390231DA3E9A2AEACBF1DF937 /* Frameworks */,
+				3B11A43197B6DE9F3CF0B6461026A8E1 /* Support Files */,
+			);
+			name = DIOFacebookAdapter;
+			path = DIOFacebookAdapter;
 			sourceTree = "<group>";
 		};
 		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
@@ -558,11 +554,11 @@
 /* Begin PBXNativeTarget section */
 		07E4850854598EAB507B636791D774FB /* FBAudienceNetwork-FBAudienceNetwork */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = E4DAFE125F4A2F723EBD8F07B0DC16F4 /* Build configuration list for PBXNativeTarget "FBAudienceNetwork-FBAudienceNetwork" */;
+			buildConfigurationList = C1BE8A92B2F0A5A870F899EEE926FF9A /* Build configuration list for PBXNativeTarget "FBAudienceNetwork-FBAudienceNetwork" */;
 			buildPhases = (
-				11C6BEDAB9EE6B1B961765043B6C90DA /* Sources */,
-				8B8F35C4559E8DAACBB87CB4FB498398 /* Frameworks */,
-				62F36D61D3586EDBEF3849A9AC9C4C6A /* Resources */,
+				E3ADDC03782BA2DD775B99238F1F10EB /* Sources */,
+				E502CD756F41CBD20D54FB313553334B /* Frameworks */,
+				CB4AA0ECACDC76EC3BA94D1CC9993113 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -585,10 +581,10 @@
 			buildRules = (
 			);
 			dependencies = (
-				F36AA92329590F13CF2793106AF76B4E /* PBXTargetDependency */,
-				749DF1809D2AB9151C44E93ABDE43881 /* PBXTargetDependency */,
-				DE7E0EC22C79B3737B845F69E064BE03 /* PBXTargetDependency */,
-				64B779F25BF94488C228C0A04776C3E2 /* PBXTargetDependency */,
+				2B26AED9BBB4313329E4BB23578BABAD /* PBXTargetDependency */,
+				FEB0A37622A1BD307BF410C7A6F43B0B /* PBXTargetDependency */,
+				A0A9ED4BD53628456189A94095D718BC /* PBXTargetDependency */,
+				5C29B36FC2FA9A67B73E261B90F3589A /* PBXTargetDependency */,
 			);
 			name = "Pods-AppLovinMediation";
 			productName = Pods_AppLovinMediation;
@@ -630,11 +626,11 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		62F36D61D3586EDBEF3849A9AC9C4C6A /* Resources */ = {
+		CB4AA0ECACDC76EC3BA94D1CC9993113 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C8B064EA8E1CB15F7807D60726C1A8C6 /* PrivacyInfo.xcprivacy in Resources */,
+				8CF4541960718B4581B88D33975A713C /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -648,6 +644,23 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
+		025DC4112754CC91CEB305E05CDED5A0 /* [CP] Copy XCFrameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBAudienceNetwork/FBAudienceNetwork-xcframeworks-input-files.xcfilelist",
+			);
+			name = "[CP] Copy XCFrameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/FBAudienceNetwork/FBAudienceNetwork-xcframeworks-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/FBAudienceNetwork/FBAudienceNetwork-xcframeworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 		0767D10B049CB169F35806FA0DC22F33 /* [CP] Copy XCFrameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -699,33 +712,9 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/DIOSDK/DIOSDK-xcframeworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		786706A59E1DE1F7C7A8F4E55952236C /* [CP] Copy XCFrameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/FBAudienceNetwork/FBAudienceNetwork-xcframeworks-input-files.xcfilelist",
-			);
-			name = "[CP] Copy XCFrameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/FBAudienceNetwork/FBAudienceNetwork-xcframeworks-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/FBAudienceNetwork/FBAudienceNetwork-xcframeworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		11C6BEDAB9EE6B1B961765043B6C90DA /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		D8DE683FF0FA0311FD881D1F253DBE33 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -734,57 +723,64 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E3ADDC03782BA2DD775B99238F1F10EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		39DFCD1D7EC6F75E6FD4A2A32D97AC1C /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "FBAudienceNetwork-FBAudienceNetwork";
-			target = 07E4850854598EAB507B636791D774FB /* FBAudienceNetwork-FBAudienceNetwork */;
-			targetProxy = FEE5F5FCDE10ED32E6619BF89443E0F7 /* PBXContainerItemProxy */;
-		};
-		64B779F25BF94488C228C0A04776C3E2 /* PBXTargetDependency */ = {
+		1BF728604C826790EBB99F39EAD516AD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = FBAudienceNetwork;
 			target = D53454FBB630479B01CA0A777383E94F /* FBAudienceNetwork */;
-			targetProxy = 97D6D3A060A7B0E109AFEAA71D9944D7 /* PBXContainerItemProxy */;
+			targetProxy = 2E89F6B0709B80701560FBE7D0085EF0 /* PBXContainerItemProxy */;
 		};
-		749DF1809D2AB9151C44E93ABDE43881 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = DIOFacebookAdapter;
-			target = 01A0B55FA45772C4BEE5CA9A4A1D54B7 /* DIOFacebookAdapter */;
-			targetProxy = 1E17C970D51F62720FBAD4A888D624C0 /* PBXContainerItemProxy */;
-		};
-		D61535C819FE44766FA153D30CEE251B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = DIOFacebookAdapter;
-			target = 01A0B55FA45772C4BEE5CA9A4A1D54B7 /* DIOFacebookAdapter */;
-			targetProxy = A0BEFB7B2AB77BEAD4BF920D1FC69FE2 /* PBXContainerItemProxy */;
-		};
-		DE7E0EC22C79B3737B845F69E064BE03 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = DIOSDK;
-			target = D6871F80A363FF4283E6794B6217A0D4 /* DIOSDK */;
-			targetProxy = F7F6BC50B2AFA67B9E5C5F181F66C563 /* PBXContainerItemProxy */;
-		};
-		F0D3DC6988BFBA246C941FFF3AB717F9 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = FBAudienceNetwork;
-			target = D53454FBB630479B01CA0A777383E94F /* FBAudienceNetwork */;
-			targetProxy = A14EE548FC01707E093FDE50CAC8853B /* PBXContainerItemProxy */;
-		};
-		F36AA92329590F13CF2793106AF76B4E /* PBXTargetDependency */ = {
+		2B26AED9BBB4313329E4BB23578BABAD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = AppLovinSDK;
 			target = 5BC46914A3617E8E5EA6E625B5DD1684 /* AppLovinSDK */;
-			targetProxy = 69DAEA52E92B7A40C346347371A2B2C2 /* PBXContainerItemProxy */;
+			targetProxy = DB6D0CDC7697D7277F77E17467FA1CE6 /* PBXContainerItemProxy */;
+		};
+		5C29B36FC2FA9A67B73E261B90F3589A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBAudienceNetwork;
+			target = D53454FBB630479B01CA0A777383E94F /* FBAudienceNetwork */;
+			targetProxy = 2C461CD20931D4EAA7BD72584A6E3235 /* PBXContainerItemProxy */;
+		};
+		647F971A549241E084FEDE29183F8E45 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "FBAudienceNetwork-FBAudienceNetwork";
+			target = 07E4850854598EAB507B636791D774FB /* FBAudienceNetwork-FBAudienceNetwork */;
+			targetProxy = DE3B712E43CC202A80B71BF067A948E3 /* PBXContainerItemProxy */;
+		};
+		A0A9ED4BD53628456189A94095D718BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DIOSDK;
+			target = D6871F80A363FF4283E6794B6217A0D4 /* DIOSDK */;
+			targetProxy = E6ECF7637C6D133ACE5D906826088294 /* PBXContainerItemProxy */;
+		};
+		EC1539119A83498A754044D4118AA946 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DIOFacebookAdapter;
+			target = 01A0B55FA45772C4BEE5CA9A4A1D54B7 /* DIOFacebookAdapter */;
+			targetProxy = 44CBCECA6F25D1026E5FB5E287072F1E /* PBXContainerItemProxy */;
+		};
+		FEB0A37622A1BD307BF410C7A6F43B0B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = DIOFacebookAdapter;
+			target = 01A0B55FA45772C4BEE5CA9A4A1D54B7 /* DIOFacebookAdapter */;
+			targetProxy = 7BE779F0E26C4DA3C051DA5A6FC2178B /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		1FA286AE00DDD7936DC03184AB05E6C2 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1057678F4B484A69EC168E9D740E1A73 /* DIOSDK.release.xcconfig */;
+			baseConfigurationReference = 0660F8A5020C566B3D87B74FAF0D4BF2 /* DIOSDK.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -838,42 +834,6 @@
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		3B4C418A1EF9F3BFC61EF57DB14EB914 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = EE3322EF0986C8689E55334C8E598C1F /* FBAudienceNetwork.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/FBAudienceNetwork";
-				IBSC_MODULE = FBAudienceNetwork;
-				INFOPLIST_FILE = "Target Support Files/FBAudienceNetwork/ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				PRODUCT_NAME = FBAudienceNetwork;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Release;
-		};
-		3ED2B4FB433EAB265E77C6DE10F734E7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = EE3322EF0986C8689E55334C8E598C1F /* FBAudienceNetwork.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -943,9 +903,28 @@
 			};
 			name = Debug;
 		};
+		431B5B5BCB4AB41038B2A0109A50DCEC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 579D2B7871C8B40FA0B08CE21412F527 /* FBAudienceNetwork.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 		4D5FE499E99568C1213E2118E3A88840 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0385E358747955571876B9400EA7F002 /* AppLovinSDK.debug.xcconfig */;
+			baseConfigurationReference = 3AD8646B358EA55E4361D3D739C87023 /* AppLovinSDK.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -963,7 +942,7 @@
 		};
 		6F3BD2ED9DD557EF7C1CB3419F00CAEF /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8F91FF8B41BCC2567B7F8A937F9AD404 /* DIOFacebookAdapter.release.xcconfig */;
+			baseConfigurationReference = C183ABB8607EEEBDD8C99F9B3B959BC2 /* DIOFacebookAdapter.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -982,7 +961,7 @@
 		};
 		83937D7F2D1C4887E325C199721A1935 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 09E6EDEA12A7D8A236D144D10B1C2FBB /* DIOFacebookAdapter.debug.xcconfig */;
+			baseConfigurationReference = 81FCFA09B2E76A0BA862E3DBD035FF51 /* DIOFacebookAdapter.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -998,27 +977,26 @@
 			};
 			name = Debug;
 		};
-		B23D44A1C412AE1F644D528C6BA0C4D5 /* Debug */ = {
+		8D0977BBEA30C89AEB4850423316318E /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 98ABA26FE954F50ECA153CF1FC1FC959 /* FBAudienceNetwork.debug.xcconfig */;
+			baseConfigurationReference = 579D2B7871C8B40FA0B08CE21412F527 /* FBAudienceNetwork.release.xcconfig */;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/FBAudienceNetwork";
+				IBSC_MODULE = FBAudienceNetwork;
+				INFOPLIST_FILE = "Target Support Files/FBAudienceNetwork/ResourceBundle-FBAudienceNetwork-FBAudienceNetwork-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
+				PRODUCT_NAME = FBAudienceNetwork;
 				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
 			};
-			name = Debug;
+			name = Release;
 		};
 		C2451E8286489562B8E75E4CD32787C1 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4CB546EFC77E53A2E29EA484B3B48D15 /* DIOSDK.debug.xcconfig */;
+			baseConfigurationReference = C02FB7D3ED087DB571D0E8E1FA4F43E4 /* DIOSDK.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -1096,9 +1074,27 @@
 			};
 			name = Release;
 		};
-		D4F2C0B84DDB9081620CC872D03BD887 /* Debug */ = {
+		CE6D1266BA6EE9C244D5D2928905C6A0 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 98ABA26FE954F50ECA153CF1FC1FC959 /* FBAudienceNetwork.debug.xcconfig */;
+			baseConfigurationReference = AE96271094C996AF1E71DC716DABD8EA /* FBAudienceNetwork.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E7F10BB85E226C1CD86702CA95D33DB4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AE96271094C996AF1E71DC716DABD8EA /* FBAudienceNetwork.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGNING_ALLOWED = NO;
 				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/FBAudienceNetwork";
@@ -1154,7 +1150,7 @@
 		};
 		E8F2E4E96E202EA0C156A5E52219F434 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D2EB44A8CC4D34D6E6B3CA434F08B3F3 /* AppLovinSDK.release.xcconfig */;
+			baseConfigurationReference = 73EB56BCDDB0EC5B1559138589A6C98F /* AppLovinSDK.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -1192,11 +1188,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		60B75239B020DE7AC9E05ACA48A3C292 /* Build configuration list for PBXAggregateTarget "FBAudienceNetwork" */ = {
+		80E2312018A7930FD5B089F8A4BDDBAE /* Build configuration list for PBXAggregateTarget "FBAudienceNetwork" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B23D44A1C412AE1F644D528C6BA0C4D5 /* Debug */,
-				3ED2B4FB433EAB265E77C6DE10F734E7 /* Release */,
+				CE6D1266BA6EE9C244D5D2928905C6A0 /* Debug */,
+				431B5B5BCB4AB41038B2A0109A50DCEC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1219,20 +1215,20 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		C1BE8A92B2F0A5A870F899EEE926FF9A /* Build configuration list for PBXNativeTarget "FBAudienceNetwork-FBAudienceNetwork" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7F10BB85E226C1CD86702CA95D33DB4 /* Debug */,
+				8D0977BBEA30C89AEB4850423316318E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		D17B1784394CFC222B842F0FDF0FB8A4 /* Build configuration list for PBXAggregateTarget "DIOSDK" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				C2451E8286489562B8E75E4CD32787C1 /* Debug */,
 				1FA286AE00DDD7936DC03184AB05E6C2 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		E4DAFE125F4A2F723EBD8F07B0DC16F4 /* Build configuration list for PBXNativeTarget "FBAudienceNetwork-FBAudienceNetwork" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D4F2C0B84DDB9081620CC872D03BD887 /* Debug */,
-				3B4C418A1EF9F3BFC61EF57DB14EB914 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
