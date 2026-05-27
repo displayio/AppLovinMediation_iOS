@@ -1,19 +1,28 @@
-### Xcode ###
-# Xcode
-#
-# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
-
-## User settings
+# Xcode user-specific settings
 xcuserdata/
-
-## compatibility with Xcode 8 and earlier (ignoring not required starting Xcode 9)
+*.xcuserstate
 *.xcscmblueprint
 *.xccheckout
+**/xcshareddata/WorkspaceSettings.xcsettings
 
-## compatibility with Xcode 3 and earlier (ignoring not required starting Xcode 4)
+# Xcode project: keep only shared files
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+
+# Build artifacts
 build/
 DerivedData/
 *.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+/*.gcno
+profile
+
+# Legacy Xcode cruft (Xcode 3 and earlier)
 *.pbxuser
 !default.pbxuser
 *.mode1v3
@@ -23,31 +32,8 @@ DerivedData/
 *.perspectivev3
 !default.perspectivev3
 
-## Xcode Patch
-*.xcodeproj/*
-!*.xcodeproj/project.pbxproj
-!*.xcodeproj/xcshareddata/
-!*.xcworkspace/contents.xcworkspacedata
-/*.gcno
-
-### Xcode Patch ###
-**/xcshareddata/WorkspaceSettings.xcsettings
-
+# CocoaPods (Podfile.lock is intentionally tracked)
 Pods/
-Podfile.lock
 
-### Xcode ###
-build
-*.xcodeproj/*
-!*.xcodeproj/project.pbxproj
-
-
-### Objective-C ###
-# OS X
+# macOS
 .DS_Store
-
-# Xcode
-profile
-DerivedData
-*.hmap
-*.ipa
