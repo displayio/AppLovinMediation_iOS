@@ -1,12 +1,16 @@
 PODS:
-  - AppLovinSDK (12.3.1)
-  - DIOSDK (4.7.1):
+  - AppLovinSDK (13.6.4)
+  - DIOSDK (4.8.1):
+    - DIOSDK/Full (= 4.8.1)
+  - DIOSDK/Core (4.8.1)
+  - DIOSDK/Full (4.8.1):
+    - DIOSDK/Core
     - FBAudienceNetwork
-  - FBAudienceNetwork (6.21.1)
+  - FBAudienceNetwork (6.22.0)
 
 DEPENDENCIES:
-  - AppLovinSDK
-  - DIOSDK (= 4.7.1)
+  - AppLovinSDK (= 13.6.4)
+  - DIOSDK (= 4.8.1)
 
 SPEC REPOS:
   trunk:
@@ -15,10 +19,10 @@ SPEC REPOS:
     - FBAudienceNetwork
 
 SPEC CHECKSUMS:
-  AppLovinSDK: d99a5a32b00e844932f4583f863780e1af835722
-  DIOSDK: 8059534eebed98d4bd3725a6255472d3535a85f1
-  FBAudienceNetwork: 85d18a65c9e35bc426bd4664cf3ae2a1172d7b60
+  AppLovinSDK: 730be87bac90c5b0f7d507c3a2530213f7685370
+  DIOSDK: 3e299853fbcce48db1666c7e7911d29ddc2a2ee6
+  FBAudienceNetwork: b05c65487114aa3bf3a68e865c60937a9fb03b69
 
-PODFILE CHECKSUM: 0e2e436ecec5be47e204a1fc8c57013dcf0c152f
+PODFILE CHECKSUM: 610f4139222ca50050e1e6c3afd46912d1a7c2d7
 
 COCOAPODS: 1.16.2
