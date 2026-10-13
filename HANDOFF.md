@@ -1,9 +1,7 @@
 # Handoff — Display.io AppLovin MAX adapter, iOS 4.8.1
 
-Status as of 2026-10-13. **Committed, not released.** The publishing copy in
-`~/Desktop/iOSWork/iOSMediationAdapters` is synced and prepared for 4.8.1 (podspec, `DIOSDK >= 4.8.1`,
-iOS 15.0; lint and SPM build pass) — only the tag and `pod trunk push` remain, see
-`iOSMediationAdapters/HANDOFF.md`. Android counterpart:
+Status as of 2026-10-13. **Released 4.8.1**: CocoaPods trunk and SPM (tag `4.8.1` in
+`~/Desktop/iOSWork/iOSMediationAdapters`); this repo is tagged `4.8.1` too. Android counterpart:
 `~/Desktop/AndroidWork/AppLovinAndroid/HANDOFF.md`.
 
 ## What was done
@@ -27,5 +25,4 @@ iOS 15.0; lint and SPM build pass) — only the tag and `pod trunk push` remain,
 ## Next steps
 
 1. Get a working AppLovin test account / SDK key and run all formats.
-2. Release (when instructed): tag `4.8.1` in `iOSMediationAdapters` and `pod trunk push` — the
-   publishing copy is already synced and bumped.
+2. Update the publisher docs (`~/Desktop/Docs/wp-documentation`, iOS adapters page) to 4.8.1.
