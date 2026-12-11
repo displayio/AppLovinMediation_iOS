@@ -1,0 +1,33 @@
+{
+  "originHash" : "d029d7a4c691471ddad71e02d123b7470fa5da5dcd8a07f0ded7047c32040cfa",
+  "pins" : [
+    {
+      "identity" : "applovin-max-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
+      "state" : {
+        "revision" : "2e3247db5e93f46ec32adc0892f455cd460868d9",
+        "version" : "13.7.1"
+      }
+    },
+    {
+      "identity" : "diosdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/displayio/DIOSDK",
+      "state" : {
+        "revision" : "2a44afa0c2803a9aa9fe01dbaa12aeeb8d8e7cfb",
+        "version" : "4.8.3"
+      }
+    },
+    {
+      "identity" : "fbaudiencenetwork",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/facebook/FBAudienceNetwork",
+      "state" : {
+        "revision" : "4a7051592f50bb276c7346d5751967cdbbd64ac6",
+        "version" : "6.22.1"
+      }
+    }
+  ],
+  "version" : 3
+}

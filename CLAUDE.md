@@ -13,38 +13,55 @@ test app. Remote: `displayio/AppLovinMediation_iOS`.
 - `DIOAdapterAppLovin/DisplayIOMediationAdapter.{h,m}` — **the deliverable**. MAX custom network
   adapter (`ALMediationAdapter` + interstitial / rewarded / ad view protocols). `SDKVersion` and
   `adapterVersion` both return `[DIOController sharedInstance].getSDKVersion`.
+  Placement type is checked before the request: ad views accept banner / infeed / interscroller /
+  inline (interswipe excluded, as on Android), interstitial and rewarded accept
+  `DIOInterstitialPlacement`; a mismatch is `MAAdapterError.invalidConfiguration`. Medium Rectangle
+  is unsupported since 4.8.3. Interstitial: only `OnClosed` hides — `OnAdCompleted` fires for display
+  interstitials when the close countdown ends (DIOSDK 4.8.3). Rewarded: reward on `OnAdCompleted`.
 - `AppLovinMediation/` — test app only (not shipped). SDK key in `AppDelegate.m`, ad unit IDs at the
-  top of `ViewController.m`: banner, MREC, infeed (`IF`), interstitial, interscroller (`IS`), inline
-  (`IL`), rewarded. Feed formats open `InlineViewController`.
+  top of `ViewController.m`: banner, infeed (`IF`), interstitial, interscroller (`IS`), inline
+  (`IL`), rewarded. Feed formats open `InlineViewController`. UIScene life cycle (`SceneDelegate`).
 - The published copy of the adapter lives in `~/Desktop/iOSWork/iOSMediationAdapters/AppLovin`
-  (`AppLovin-DIO-Adapter.podspec`). Keep it in sync on release.
+  (SPM product `AppLovin-DIO-Adapter`, with and without Meta). Keep it in sync on release.
 
 ## Dependencies & build
 
-- CocoaPods: `DIOSDK` 4.8.1 (pulls `FBAudienceNetwork` 6.22.0), `AppLovinSDK` 13.6.4.
-- `platform :ios, '15.0'`; the Podfile `post_install` raises every pod target to 15.0 (Xcode 27
-  rejects anything lower). App target: iOS 15.2.
+- Swift Package Manager only (CocoaPods removed in 4.8.3): `AppLovin-MAX-Swift-Package` 13.7.1
+  (product `AppLovinSDK`) and `displayio/DIOSDK` 4.8.3. App target: iOS 15.2.
+- Two app targets/schemes with the same sources, so both published variants get tested:
+
+| Scheme | DIOSDK product | Bundle id |
+|---|---|---|
+| `AppLovinMediation` | `DIOSDK` (brings `FBAudienceNetwork`) | `com.DisplayIO.AppLovinMediation` |
+| `AppLovinMediation-NoFAN` | `DIOSDK-WithoutFBAudienceNetwork` | `com.DisplayIO.AppLovinMediation.nofan` |
+
+  A source file added to the app must go into both targets.
 
 ```bash
-pod install
-xcodebuild -workspace AppLovinMediation.xcworkspace -scheme AppLovinMediation \
+xcodebuild -project AppLovinMediation.xcodeproj -scheme AppLovinMediation \
+  -sdk iphonesimulator -configuration Debug -destination 'generic/platform=iOS Simulator' build
+xcodebuild -project AppLovinMediation.xcodeproj -scheme AppLovinMediation-NoFAN \
   -sdk iphonesimulator -configuration Debug -destination 'generic/platform=iOS Simulator' build
 ```
+
+Meta check for the NoFAN build: the `.app` has no `FBAudienceNetwork.framework` and
+`otool -L AppLovinMediation-NoFAN.app/AppLovinMediation-NoFAN.debug.dylib` does not list it.
 
 ## Things to know
 
 - The test SDK key is rejected by AppLovin (account / app likely suspended), so ad loading through
   MAX cannot be verified at runtime — only that the SDK initializes and the adapter compiles against
-  the current MAX API. See [`HANDOFF.md`](./HANDOFF.md).
+  the current MAX API. 4.8.3 was verified by build only: both schemes build for device, the adapter
+  class is in both apps, `FBAudienceNetwork` only in the Meta variant.
 - The Android counterpart is `~/Desktop/AndroidWork/AppLovinAndroid` — keep event mapping in parity.
 
 ## Versions & docs (rules)
 
 - Adapter version is three-part and **always equals the DIO SDK version** it ships with (e.g.
-  `4.8.1`); the adapter reports the SDK version, so it follows automatically. Bump the podspec in
-  `iOSMediationAdapters` to the same version on release.
-- On **every** update (SDK bump, fix, feature) update all three files in the same change:
-  [`CHANGELOG.md`](./CHANGELOG.md) (new section for the version), [`HANDOFF.md`](./HANDOFF.md)
-  (current state, open problems, next steps) and this `CLAUDE.md` (versions, rules, structure).
+  `4.8.3`); the adapter reports the SDK version, so it follows automatically. It is published from
+  `iOSMediationAdapters` (SPM only) together with the other adapters, under one tag.
+- On **every** update (SDK bump, fix, feature) update both files in the same change:
+  [`CHANGELOG.md`](./CHANGELOG.md) (new section for the version) and this `CLAUDE.md` (versions,
+  rules, structure). There is no handoff file: `HANDOFF.md` is gitignored, do not create it.
 - Commits: Conventional Commits; **do not add a Co-Authored-By trailer and do not mention Claude
   in commit messages.**

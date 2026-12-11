@@ -7,6 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		04B1DD95D84E9B989874EC03 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06E354E104B4C351D2F3712D /* Foundation.framework */; };
+		22B177D652630FF34C927794 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226F127FB249C009BAC58 /* ViewController.m */; };
+		3B6A088D428021181F1A08C5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DB6226F327FB249C009BAC58 /* Main.storyboard */; };
+		4853A3C6808347353556ED9F /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226EB27FB249C009BAC58 /* AppDelegate.m */; };
+		63C200315CFEB352424AF307 /* AppLovinSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 13C527ACACF9BD889D0D2B68 /* AppLovinSDK */; };
+		83B3D711BA45DE3BCBE7B321 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226EE27FB249C009BAC58 /* SceneDelegate.m */; };
+		99140BBDEA1DAC47A77F1763 /* DIOSDK-WithoutFBAudienceNetwork in Frameworks */ = {isa = PBXBuildFile; productRef = FFA0FB9C8BA099541125E5A1 /* DIOSDK-WithoutFBAudienceNetwork */; };
+		BBDEFF1A758D78F67973AA89 /* DIOSDK in Frameworks */ = {isa = PBXBuildFile; productRef = EEA83592DED649126EBF5469 /* DIOSDK */; };
+		D345DD82615749CEBB75E541 /* AppLovinSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 76FD96C6D7C30DAE6654C9D8 /* AppLovinSDK */; };
 		DB6226EC27FB249C009BAC58 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226EB27FB249C009BAC58 /* AppDelegate.m */; };
 		DB6226EF27FB249C009BAC58 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226EE27FB249C009BAC58 /* SceneDelegate.m */; };
 		DB6226F227FB249C009BAC58 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226F127FB249C009BAC58 /* ViewController.m */; };
@@ -16,7 +25,11 @@
 		DB6226FD27FB249E009BAC58 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226FC27FB249E009BAC58 /* main.m */; };
 		DB62272127FB66C1009BAC58 /* DisplayIOMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = DB62272027FB66C1009BAC58 /* DisplayIOMediationAdapter.m */; };
 		DBDDAF2E2AA090D6002C720D /* InlineViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DBDDAF2C2AA090D5002C720D /* InlineViewController.m */; };
-		F286E2B248EB7039AAB5DF31 /* Pods_AppLovinMediation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 07DA83E24329835859047805 /* Pods_AppLovinMediation.framework */; };
+		DD2DCA568E010335D4EF2E29 /* InlineViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DBDDAF2C2AA090D5002C720D /* InlineViewController.m */; };
+		E115B67B86512C3B7CDAB623 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6226FC27FB249E009BAC58 /* main.m */; };
+		E96D1CA79D03BD82FBDE5273 /* DisplayIOMediationAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = DB62272027FB66C1009BAC58 /* DisplayIOMediationAdapter.m */; };
+		F2C444EAEE6F176D7100D16B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DB6226F827FB249E009BAC58 /* LaunchScreen.storyboard */; };
+		F7BCC252649CB0AA3CAA1656 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DB6226F627FB249E009BAC58 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,9 +50,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		07DA83E24329835859047805 /* Pods_AppLovinMediation.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AppLovinMediation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		BDC1CF4804446D30E8099C96 /* Pods-AppLovinMediation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppLovinMediation.debug.xcconfig"; path = "Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation.debug.xcconfig"; sourceTree = "<group>"; };
-		C2E714EC7C36850D1333B68A /* Pods-AppLovinMediation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AppLovinMediation.release.xcconfig"; path = "Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation.release.xcconfig"; sourceTree = "<group>"; };
+		06E354E104B4C351D2F3712D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		56A754CE2A4549F0DA5B7B60 /* AppLovinMediation-NoFAN.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AppLovinMediation-NoFAN.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		DB6226E727FB249C009BAC58 /* AppLovinMediation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppLovinMediation.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DB6226EA27FB249C009BAC58 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		DB6226EB27FB249C009BAC58 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -65,7 +77,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				F286E2B248EB7039AAB5DF31 /* Pods_AppLovinMediation.framework in Frameworks */,
+				63C200315CFEB352424AF307 /* AppLovinSDK in Frameworks */,
+				BBDEFF1A758D78F67973AA89 /* DIOSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,16 +96,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E28EA9DB223C292A4041BC30 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04B1DD95D84E9B989874EC03 /* Foundation.framework in Frameworks */,
+				D345DD82615749CEBB75E541 /* AppLovinSDK in Frameworks */,
+				99140BBDEA1DAC47A77F1763 /* DIOSDK-WithoutFBAudienceNetwork in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		BE04331F8A67C5EDAA3342E7 /* Pods */ = {
+		CA7F2ECD685BFAB2376EBF32 /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				BDC1CF4804446D30E8099C96 /* Pods-AppLovinMediation.debug.xcconfig */,
-				C2E714EC7C36850D1333B68A /* Pods-AppLovinMediation.release.xcconfig */,
+				06E354E104B4C351D2F3712D /* Foundation.framework */,
 			);
-			path = Pods;
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		DB6226DE27FB249C009BAC58 = {
@@ -101,7 +123,6 @@
 				DBDDAF2F2AA0937A002C720D /* DIOAdapterAppLovin */,
 				DB6226E927FB249C009BAC58 /* AppLovinMediation */,
 				DB6226E827FB249C009BAC58 /* Products */,
-				BE04331F8A67C5EDAA3342E7 /* Pods */,
 				DDCC6710C4545404DA2FA303 /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -112,6 +133,7 @@
 				DB6226E727FB249C009BAC58 /* AppLovinMediation.app */,
 				DB62270227FB249E009BAC58 /* AppLovinMediationTests.xctest */,
 				DB62270C27FB249E009BAC58 /* AppLovinMediationUITests.xctest */,
+				56A754CE2A4549F0DA5B7B60 /* AppLovinMediation-NoFAN.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -148,7 +170,7 @@
 		DDCC6710C4545404DA2FA303 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				07DA83E24329835859047805 /* Pods_AppLovinMediation.framework */,
+				CA7F2ECD685BFAB2376EBF32 /* iOS */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -156,22 +178,44 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		69A0AD4CBCF940544D65FB17 /* AppLovinMediation-NoFAN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E80D83ECD4306F0078C7471D /* Build configuration list for PBXNativeTarget "AppLovinMediation-NoFAN" */;
+			buildPhases = (
+				BC6A3201896DAE574AA4FCCE /* Sources */,
+				E28EA9DB223C292A4041BC30 /* Frameworks */,
+				9ABB88324CFA7C4C7D791213 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "AppLovinMediation-NoFAN";
+			packageProductDependencies = (
+				76FD96C6D7C30DAE6654C9D8 /* AppLovinSDK */,
+				FFA0FB9C8BA099541125E5A1 /* DIOSDK-WithoutFBAudienceNetwork */,
+			);
+			productName = "AppLovinMediation-NoFAN";
+			productReference = 56A754CE2A4549F0DA5B7B60 /* AppLovinMediation-NoFAN.app */;
+			productType = "com.apple.product-type.application";
+		};
 		DB6226E627FB249C009BAC58 /* AppLovinMediation */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = DB62271627FB249E009BAC58 /* Build configuration list for PBXNativeTarget "AppLovinMediation" */;
 			buildPhases = (
-				35304B72F098F3721B090861 /* [CP] Check Pods Manifest.lock */,
 				DB6226E327FB249C009BAC58 /* Sources */,
 				DB6226E427FB249C009BAC58 /* Frameworks */,
 				DB6226E527FB249C009BAC58 /* Resources */,
-				D43BB4BB978295379F746924 /* [CP] Embed Pods Frameworks */,
-				5E6176059FB6390CBA001A78 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = AppLovinMediation;
+			packageProductDependencies = (
+				13C527ACACF9BD889D0D2B68 /* AppLovinSDK */,
+				EEA83592DED649126EBF5469 /* DIOSDK */,
+			);
 			productName = AppLovinMediation;
 			productReference = DB6226E727FB249C009BAC58 /* AppLovinMediation.app */;
 			productType = "com.apple.product-type.application";
@@ -243,6 +287,10 @@
 				Base,
 			);
 			mainGroup = DB6226DE27FB249C009BAC58;
+			packageReferences = (
+				CC54B5564D1F12D9C56F4689 /* XCRemoteSwiftPackageReference "AppLovin-MAX-Swift-Package" */,
+				82B054A8A02A916F676801EF /* XCRemoteSwiftPackageReference "DIOSDK" */,
+			);
 			productRefGroup = DB6226E827FB249C009BAC58 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -250,11 +298,22 @@
 				DB6226E627FB249C009BAC58 /* AppLovinMediation */,
 				DB62270127FB249E009BAC58 /* AppLovinMediationTests */,
 				DB62270B27FB249E009BAC58 /* AppLovinMediationUITests */,
+				69A0AD4CBCF940544D65FB17 /* AppLovinMediation-NoFAN */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		9ABB88324CFA7C4C7D791213 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2C444EAEE6F176D7100D16B /* LaunchScreen.storyboard in Resources */,
+				F7BCC252649CB0AA3CAA1656 /* Assets.xcassets in Resources */,
+				3B6A088D428021181F1A08C5 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DB6226E527FB249C009BAC58 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -281,66 +340,20 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		35304B72F098F3721B090861 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AppLovinMediation-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		5E6176059FB6390CBA001A78 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		D43BB4BB978295379F746924 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AppLovinMediation/Pods-AppLovinMediation-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
+		BC6A3201896DAE574AA4FCCE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E96D1CA79D03BD82FBDE5273 /* DisplayIOMediationAdapter.m in Sources */,
+				22B177D652630FF34C927794 /* ViewController.m in Sources */,
+				4853A3C6808347353556ED9F /* AppDelegate.m in Sources */,
+				DD2DCA568E010335D4EF2E29 /* InlineViewController.m in Sources */,
+				E115B67B86512C3B7CDAB623 /* main.m in Sources */,
+				83B3D711BA45DE3BCBE7B321 /* SceneDelegate.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		DB6226E327FB249C009BAC58 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -403,6 +416,70 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		342A3771448C5C77A1E1AA3B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 648K5S3J6U;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AppLovinMediation/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.DisplayIO.AppLovinMediation.nofan;
+				PRODUCT_MODULE_NAME = AppLovinMediation;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3790FD06DED0009AE3424AE5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 648K5S3J6U;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AppLovinMediation/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.DisplayIO.AppLovinMediation.nofan;
+				PRODUCT_MODULE_NAME = AppLovinMediation;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		DB62271427FB249E009BAC58 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -517,7 +594,6 @@
 		};
 		DB62271727FB249E009BAC58 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BDC1CF4804446D30E8099C96 /* Pods-AppLovinMediation.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -536,6 +612,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.DisplayIO.AppLovinMediation;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -545,7 +625,6 @@
 		};
 		DB62271827FB249E009BAC58 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C2E714EC7C36850D1333B68A /* Pods-AppLovinMediation.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -564,6 +643,10 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.DisplayIO.AppLovinMediation;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -674,7 +757,58 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		E80D83ECD4306F0078C7471D /* Build configuration list for PBXNativeTarget "AppLovinMediation-NoFAN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3790FD06DED0009AE3424AE5 /* Release */,
+				342A3771448C5C77A1E1AA3B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		82B054A8A02A916F676801EF /* XCRemoteSwiftPackageReference "DIOSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/displayio/DIOSDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.8.3;
+			};
+		};
+		CC54B5564D1F12D9C56F4689 /* XCRemoteSwiftPackageReference "AppLovin-MAX-Swift-Package" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		13C527ACACF9BD889D0D2B68 /* AppLovinSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC54B5564D1F12D9C56F4689 /* XCRemoteSwiftPackageReference "AppLovin-MAX-Swift-Package" */;
+			productName = AppLovinSDK;
+		};
+		76FD96C6D7C30DAE6654C9D8 /* AppLovinSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CC54B5564D1F12D9C56F4689 /* XCRemoteSwiftPackageReference "AppLovin-MAX-Swift-Package" */;
+			productName = AppLovinSDK;
+		};
+		EEA83592DED649126EBF5469 /* DIOSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82B054A8A02A916F676801EF /* XCRemoteSwiftPackageReference "DIOSDK" */;
+			productName = DIOSDK;
+		};
+		FFA0FB9C8BA099541125E5A1 /* DIOSDK-WithoutFBAudienceNetwork */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82B054A8A02A916F676801EF /* XCRemoteSwiftPackageReference "DIOSDK" */;
+			productName = "DIOSDK-WithoutFBAudienceNetwork";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DB6226DF27FB249C009BAC58 /* Project object */;
 }

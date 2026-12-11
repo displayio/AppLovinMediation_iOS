@@ -13,7 +13,6 @@
 
 @interface ViewController ()<MAAdViewAdDelegate, MAAdDelegate, MARewardedAdDelegate>
 @property (weak, nonatomic) IBOutlet UIButton *bannerButton;
-@property (weak, nonatomic) IBOutlet UIButton *mRectButton;
 @property (weak, nonatomic) IBOutlet UIButton *inFeedButton;
 @property (weak, nonatomic) IBOutlet UIButton *interstitialButton;
 @property (weak, nonatomic) IBOutlet UIButton *interscrollerButton;
@@ -29,7 +28,6 @@
 @implementation ViewController
 
 NSString *bannerID = @"e37f5572855feab1";
-NSString *mRectID = @"be4c536771ef3142";
 NSString *inFeedID = @"fce17514958843dd";
 NSString *interstitialID = @"88a2c8359162b418";
 NSString *interscrollerlID = @"33df6d2f311a2004";
@@ -53,9 +51,6 @@ NSString *rvID = @"140a474097abb735";
 
 - (IBAction)pressBannerButton:(id)sender {
     [self createInlineAd:bannerID];
-}
-- (IBAction)pressMediumRectButton:(id)sender {
-    [self createInlineAd:mRectID];
 }
 - (IBAction)pressInFeedButton:(id)sender {
     [self goToFeed:inFeedID type:@"IF"];

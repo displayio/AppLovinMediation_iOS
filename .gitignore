@@ -9,6 +9,7 @@ xcuserdata/
 *.xcodeproj/*
 !*.xcodeproj/project.pbxproj
 !*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
 !*.xcworkspace/contents.xcworkspacedata
 
 # Build artifacts
@@ -32,8 +33,8 @@ profile
 *.perspectivev3
 !default.perspectivev3
 
-# CocoaPods (Podfile.lock is intentionally tracked)
-Pods/
 
 # macOS
 .DS_Store
+
+HANDOFF.md
